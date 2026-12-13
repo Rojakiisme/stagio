@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f5f6" media="(prefers-color-scheme: light)">
+  <title>Stagio: control PowerPoint and music from your phone</title>
+  <meta name="description" content="Free during the beta. Run an event alone: change PowerPoint slides, fade your music and switch the projector from one console or your phone. Windows and Mac.">
+  <link rel="canonical" href="https://rojakiisme.github.io/stagio/">
+  <!-- What chat apps and social sites show when this page is shared. The picture: design/share/ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stagio">
+  <meta property="og:title" content="Stagio: control PowerPoint and music from your phone">
+  <meta property="og:description" content="Free during the beta. Run an event alone: change PowerPoint slides, fade your music and switch the projector from one console or your phone. Windows and Mac.">
+  <meta property="og:url" content="https://rojakiisme.github.io/stagio/">
+  <meta property="og:image" content="https://rojakiisme.github.io/stagio/img/share-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stagio's console with the slides, the music and the cues, and the same show on a phone">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stagio","description":"Free during the beta. Run an event alone: change PowerPoint slides, fade your music and switch the projector from one console or your phone. Windows and Mac.","url":"https://rojakiisme.github.io/stagio/","image":"https://rojakiisme.github.io/stagio/img/share-en.png","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, macOS","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <link rel="icon" type="image/png" href="icons/favicon.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css?v=20261212">
+  <script src="prefs.js?v=20261212"></script>
+  <script src="logo.js?v=20261212" defer></script>
+  <script src="site.js?v=20261212" defer></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="./"><img src="icons/icon-192.png" alt="" width="28" height="28"><picture><source srcset="icons/wordmark-ink.svg" media="(prefers-color-scheme: light)"><img class="wm" src="icons/wordmark.svg" alt="Stagio" width="62" height="20"></picture></a>
+      <nav class="topnav" aria-label="Site">
+        <a class="in-page" href="#features"><span class="zh">功能</span><span class="en">Features</span></a>
+        <a class="in-page" href="#phone"><span class="zh">手机遥控</span><span class="en">Phone</span></a>
+        <a href="#download"><span class="zh">下载</span><span class="en">Download</span></a>
+        <a href="tutorial/" data-guide="tutorial/"><span class="zh">学习</span><span class="en">Learn</span></a>
+        <a class="ext" href="https://github.com/Rojakiisme/stagio">GitHub</a>
+        <button class="langbtn" type="button" data-lang-toggle>English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="hero-logo"><picture><source srcset="icons/lockup-ink.svg" media="(prefers-color-scheme: light)"><img src="icons/lockup.svg" alt="Stagio" width="864" height="234"></picture></div>
+        <h1><span class="zh">一个人，掌控投影片、音乐和投影。</span><span class="en">One person runs the slides, the music and the projector.</span></h1>
+        <p class="lead"><span class="zh">Stagio 把 PowerPoint、音乐播放程序和投影集中在一个控台上。坐在电脑前操作，或拿着手机当遥控器走动都可以。</span><span class="en">Stagio puts PowerPoint, your music player and the projector on one console. Run the event from the computer, or walk around with your phone as the remote.</span></p>
+        <div class="actions">
+          <a class="btn primary big for-win" href="#download" data-set-os="win"><span class="zh">下载 Windows 版</span><span class="en">Download for Windows</span></a>
+          <a class="btn primary big for-mac" href="#download" data-set-os="mac"><span class="zh">下载 Mac 版</span><span class="en">Download for Mac</span> <small><span class="zh">测试版</span><span class="en">test version</span></small></a>
+          <a class="btn big" href="tutorial/" data-guide="tutorial/"><span class="zh">30 分钟上手</span><span class="en">30-minute tutorial</span></a>
+        </div>
+        <p class="meta">
+          <span class="for-win-only"><span class="zh">用 Mac？</span><span class="en">On a Mac?</span> <a href="#download" data-set-os="mac"><span class="zh">Mac 版（测试版）</span><span class="en">The Mac test version</span></a> · </span>
+          <span class="for-mac-only"><span class="zh">用 Windows？</span><span class="en">On Windows?</span> <a href="#download" data-set-os="win"><span class="zh">Windows 版</span><span class="en">The Windows version</span></a> · </span>
+          <a href="guide/" data-guide="guide/" data-hash="#video"><span class="zh">看 1 分 47 秒的介绍视频</span><span class="en">Watch the 1:47 video</span></a>
+        </p>
+        <ul class="facts">
+          <li><span class="zh">测试期间免费</span><span class="en">Free during the beta</span></li>
+          <li><span class="zh">不用账号，不上云端</span><span class="en">No account, nothing in the cloud</span></li>
+          <li><span class="zh">配合你现有的 PowerPoint</span><span class="en">Works with the PowerPoint you have</span></li>
+          <li><span class="zh">手机不用装 App</span><span class="en">No app on the phone</span></li>
+        </ul>
+      </div>
+
+      <!-- A small console to press: what one person does during an event. Drawn here, no real slides. -->
+      <div class="demo-wrap">
+        <div class="demo" id="demo" tabindex="0" role="group" aria-roledescription="demo" aria-label="Stagio demo: slides, black screen, music fades and cues">
+          <div class="demo-top">
+            <span class="t">Stagio</span>
+            <span class="live" id="dmPpt">PPT <b>LIVE 1/5</b></span>
+            <span id="dmMusic">MUSIC <b>PLAYING</b></span>
+            <span>LINK <b>OK</b></span>
+          </div>
+          <div class="demo-main">
+            <div class="scr prog">
+              <span class="tl" id="dmTally">PROGRAM</span>
+              <div class="screen" id="dmProg"><div class="host"></div><div class="blackout"></div></div>
+              <p class="cap" id="dmProgCap" aria-live="polite"></p>
+            </div>
+            <div class="demo-side">
+              <div class="scr prev">
+                <span class="tl">NEXT</span>
+                <div class="screen" id="dmPrev"><div class="host"></div></div>
+                <p class="cap" id="dmPrevCap"></p>
+              </div>
+              <div class="music">
+                <div class="trk">Morning Light<small>Demo · <span class="zh">你的播放程序</span><span class="en">your music player</span></small></div>
+                <div class="meter" aria-hidden="true"><i id="dmLevel"></i></div>
+                <div class="row"><span>LEVEL</span><span id="dmLevelTxt">70%</span></div>
+                <div class="demo-btns music-btns">
+                  <button class="db sm" type="button" data-act="fadeout">Fade out</button>
+                  <button class="db sm" type="button" data-act="fadein">Fade in</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="demo-btns">
+            <button class="db" type="button" data-act="prev">Prev</button>
+            <button class="db" type="button" data-act="black" id="dmBlack" aria-pressed="false">Black</button>
+            <button class="db next" type="button" data-act="next">Next</button>
+          </div>
+          <div class="cues">
+            <button class="cue" type="button" data-cue="opening" style="--c:#3dd68c">Opening<small>music out, slide 1</small></button>
+            <button class="cue" type="button" data-cue="break" style="--c:#f0a020">Break<small>black, music in</small></button>
+            <button class="cue" type="button" data-cue="resume" style="--c:#5aa0f0">Resume<small>music out, slides on</small></button>
+            <button class="cue" type="button" data-cue="close" style="--c:#e5484d">Close<small>black, exit music</small></button>
+          </div>
+        </div>
+        <p class="demo-note"><span><span class="zh">试试看：活动中你按的就是这些。投影片、音乐和投影一起变。</span><span class="en">Try it: these are the buttons you press during an event. Slides, music and projector move together.</span></span><span><kbd>←</kbd> <kbd>→</kbd> <kbd>B</kbd></span></p>
+      </div>
+    </section>
+
+    <section class="band alt" id="features">
+      <div class="wrap">
+        <p class="label"><span class="lamp"></span><span class="zh">功能</span><span class="en">What it does</span></p>
+        <h2 class="sec-h"><span class="zh">整场活动，一个控台</span><span class="en">One console for the whole event</span></h2>
+        <p class="sec-lead"><span class="zh">每个版本只显示自己有的功能，用不到的不会出现，也不用设定。</span><span class="en">Each edition shows only what it has, so there is nothing to set up that you won't use.</span></p>
+        <div class="features">
+          <article class="feat">
+            <div class="media"><img src="img/feat-slides.png" width="1182" height="739" alt="Program, preview, notes, the slide buttons and every slide" loading="lazy"></div>
+            <div class="feat-body">
+              <h3><span class="zh">投影片</span><span class="en">Slides</span></h3>
+              <p><span class="zh">投影上真正的画面、下一页、备注和计时。一下就黑屏、白屏或跳到任一页；拖一下就能调整顺序。电脑上的编辑窗口不会跟着跳。</span><span class="en">What the projector really shows, the next slide, notes and timers. Black, white or any slide in one press; drag a slide to move it. The editing window on the computer stays where it is.</span></p>
+              <div class="eds"><span class="tag"><span class="zh">所有版本</span><span class="en">All editions</span></span></div>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="media"><img src="img/feat-music.png" width="708" height="410" alt="Music: the track, play and skip, level, fade out, fade in, fade from one level to another" loading="lazy"></div>
+            <div class="feat-body">
+              <h3><span class="zh">音乐和淡入淡出</span><span class="en">Music and fades</span></h3>
+              <p><span class="zh">控制你本来就在用的播放程序：播放、暂停，平滑地淡出、淡入或淡到任一音量。</span><span class="en">Plays, pauses and fades the player you already use: smoothly out, in, or to any level.</span></p>
+              <div class="eds"><span class="tag">Standard · Extra</span></div>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="media"><img src="guide/img/mixer.png" width="677" height="342" alt="The mixer: microphone live, faders and meters for the mic, music, slide videos and master" loading="lazy"></div>
+            <div class="feat-body">
+              <h3><span class="zh">混音</span><span class="en">Mixer</span></h3>
+              <p><span class="zh">没有音响系统？麦克风经过 EQ 直接送到喇叭，每个声音来源都有推子和音量表，有人讲话时音乐自动降低。</span><span class="en">No PA? The microphone goes to the speakers with EQ, each source has a fader and a meter, and the music dips while someone speaks.</span></p>
+              <div class="eds"><span class="tag">Standard · Extra</span><span class="tag warn"><span class="zh">只有 Windows</span><span class="en">Windows only</span></span></div>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="media cover"><img src="guide/img/countdown.png" width="1920" height="1080" alt="The countdown on the projector: Starting soon, 9:57" loading="lazy"></div>
+            <div class="feat-body">
+              <h3><span class="zh">开场倒数和节目流程</span><span class="en">Countdown and run of show</span></h3>
+              <p><span class="zh">投影上全屏倒数，音乐刚好在零秒结束。Extra 可以排好整场流程，按一下就进入下一段。</span><span class="en">A full-screen countdown on the projector, with the music ending at zero. Extra plans the whole event: one press goes to the next part.</span></p>
+              <div class="eds"><span class="tag">Standard · Extra</span></div>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="media cover"><img src="guide/img/stage.png" width="1180" height="820" alt="The stage display on a tablet: a message, this slide, the next slide and the notes" loading="lazy"></div>
+            <div class="feat-body">
+              <h3><span class="zh">讲台提示屏</span><span class="en">Stage display</span></h3>
+              <p><span class="zh">讲员的手机或平板上有这一页、下一页、备注、剩余时间，还有你发过去的讯息。</span><span class="en">The speaker's phone or tablet shows this slide, the next, the notes, the time left and your messages.</span></p>
+              <div class="eds"><span class="tag">Extra</span></div>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="media cover"><img src="guide/img/check.png" width="1920" height="1080" alt="Check: a list of what is ready and what needs a look before the event" loading="lazy"></div>
+            <div class="feat-body">
+              <h3><span class="zh">开场前检查</span><span class="en">A check before the event</span></h3>
+              <p><span class="zh">投影、声音、手机连线、防火墙、文件：一页列出哪些好了、哪些要看一下，还能一键修好。</span><span class="en">Projector, sound, phones, the firewall, your files: one page says what is ready and what needs a look, with a fix where there is one.</span></p>
+              <div class="eds"><span class="tag"><span class="zh">所有版本</span><span class="en">All editions</span></span></div>
+            </div>
+          </article>
+        </div>
+        <p class="more"><span class="zh">还有：Cue（一个按钮执行一串动作）、耳机预听、修好翻页很慢的 Canva 文件。<a href="guide/" data-guide="guide/">详见使用说明 →</a></span><span class="en">Also: cues (one press for a sequence of steps), headphone preview, and a fix for slow Canva files. <a href="guide/" data-guide="guide/">All in the guide →</a></span></p>
+      </div>
+    </section>
+
+    <section class="band" id="phone">
+      <div class="wrap phone-band">
+        <div>
+          <p class="label"><span class="lamp ok"></span><span class="zh">手机遥控</span><span class="en">Phone remote</span></p>
+          <h2 class="sec-h"><span class="zh">手机就是遥控器</span><span class="en">Your phone is the remote</span></h2>
+          <p class="sec-lead"><span class="zh">在场地里走动、站在讲台边，或坐在后面：翻页、黑屏、音乐和 Cue 都在手上。不用装 App。</span><span class="en">Walk the room, stand by the lectern or sit at the back: slides, black, music and cues in your hand. No app to install.</span></p>
+          <ol class="how">
+            <li><span class="zh">在电脑的 Stagio 点 <b>Remote</b>，用手机相机扫二维码。</span><span class="en">On the computer, click <b>Remote</b> in Stagio and scan the code with the phone's camera.</span></li>
+            <li><span class="zh">第一次会有一个五步的导览，告诉你每样东西在哪里。</span><span class="en">The first time, a five-step tour shows where everything is.</span></li>
+            <li><span class="zh">按下面的大按钮开始放映：上一页、黑屏、白屏、下一页一直在手边。</span><span class="en">Start the show with the big button at the bottom: Prev, Black, White and Next stay in reach.</span></li>
+          </ol>
+          <ul class="chips">
+            <li><span class="zh">任何手机的浏览器</span><span class="en">Any phone's browser</span></li>
+            <li data-os="win"><span class="zh">没有 Wi-Fi：Stagio Wi-Fi</span><span class="en">No Wi-Fi: Stagio Wi-Fi</span></li>
+            <li data-os="mac"><span class="zh">没有 Wi-Fi：手机热点</span><span class="en">No Wi-Fi: the phone's hotspot</span></li>
+            <li><span class="zh">Android 蓝牙遥控</span><span class="en">Bluetooth remote on Android</span></li>
+            <li><span class="zh">每台手机一把钥匙</span><span class="en">A key for every phone</span></li>
+          </ul>
+        </div>
+        <div class="phones">
+          <figure><img src="guide/img/phone.png" width="488" height="1055" alt="Stagio on a phone during the show: the slide on the projector, the next one, and Prev, Black, White, Next" loading="lazy"><figcaption><span class="zh">放映中</span><span class="en">During the show</span></figcaption></figure>
+          <figure><img src="guide/img/phone-music.png" width="488" height="1055" alt="Music on the phone: the track, play and pause, level, fade out and fade in" loading="lazy"><figcaption><span class="zh">音乐和淡入淡出</span><span class="en">Music and fades</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fixed links: the "downloads" release always holds each edition's newest files. -->
+    <section class="band alt" id="download">
+      <div class="wrap">
+        <div class="sec-top">
+          <div>
+            <p class="label"><span class="lamp"></span><span class="zh">下载</span><span class="en">Download</span></p>
+            <h2 class="sec-h"><span class="zh">选一个版本，下载一个文件</span><span class="en">Pick an edition, get one file</span></h2>
+            <p class="sec-lead"><span class="zh">大的版本包含小的版本的全部功能。三个版本的设置共用，随时可以换。</span><span class="en">Each bigger edition has everything of the smaller one. They share their settings, so you can switch any time.</span></p>
+          </div>
+          <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+        </div>
+
+        <div class="editions">
+          <article class="ed">
+            <div class="ed-h"><h3><span>Stagio</span> Lite</h3><span class="tag" data-os="win">Beta 1.9</span><span class="tag" data-os="mac">Beta 1.9</span></div>
+            <p class="for"><span class="zh">你自己上台讲投影片：讲员、老师、做报告的人。</span><span class="en">You present your own slides: speakers, teachers, anyone giving a talk.</span></p>
+            <ul>
+              <li><span class="zh">手机当翻页器，看到下一页、备注和计时</span><span class="en">Your phone as the clicker, with the next slide, notes and timers</span></li>
+              <li><span class="zh">黑屏、白屏，和投影上真正的画面</span><span class="en">Black or white screen, and the real picture on the projector</span></li>
+              <li data-os="win"><span class="zh">投影片里的视频：播放、暂停、剩余时间，播完可自动换页</span><span class="en">Videos in your slides: play, pause, time left, next slide when one ends</span></li>
+              <li data-os="win"><span class="zh">投影模式（复制、扩展等）和音量，放投影片里的影片也方便</span><span class="en">Projector mode (duplicate, extend…) and the volume, for videos in your slides</span></li>
+              <li data-os="mac"><span class="zh">复制或扩展屏幕和音量，放投影片里的影片也方便</span><span class="en">Duplicate or extend, and the volume, for videos in your slides</span></li>
+              <li><span class="zh">开场前检查</span><span class="en">A check before the event</span></li>
+              <li data-os="win"><span class="zh">让翻页很慢的文件变快</span><span class="en">Speeds up files that change slides slowly</span></li>
+            </ul>
+            <div class="dl">
+              <a class="btn primary" data-os="win" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Lite-Setup-Windows.exe"><span class="zh">下载 Lite · Windows</span><span class="en">Download Lite · Windows</span></a>
+              <div class="two" data-os="mac">
+                <a class="btn primary" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Lite-Mac-AppleSilicon.dmg">Apple silicon</a>
+                <a class="btn" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Lite-Mac-Intel.dmg">Intel</a>
+              </div>
+              <p class="file" data-os="win">Stagio-Lite-Setup-Windows.exe · 113 MB</p>
+              <p class="file" data-os="mac">Stagio-Lite-Mac-….dmg · 121–128 MB</p>
+            </div>
+          </article>
+
+          <article class="ed pick">
+            <span class="flag"><span class="zh">不确定？选这个</span><span class="en">Not sure? This one</span></span>
+            <div class="ed-h"><h3><span>Stagio</span> Standard</h3><span class="tag" data-os="win">Beta 1.10</span><span class="tag" data-os="mac">Beta 1.9</span></div>
+            <p class="for"><span class="zh">你在后面帮忙控投影片和音乐。</span><span class="en">You run the slides and the music from the back.</span></p>
+            <p class="plus"><span class="zh">Lite 的全部，再加上</span><span class="en">Everything in Lite, and</span></p>
+            <ul>
+              <li data-os="win"><span class="zh">任何播放程序的音乐（音乐 App、媒体播放器、浏览器），平滑淡入淡出</span><span class="en">Music from any player (a music app, a media player, a browser), with smooth fades</span></li>
+              <li data-os="mac"><span class="zh">“音乐”App 或 Spotify 的音乐，平滑淡入淡出</span><span class="en">Music from the Music app or Spotify, with smooth fades</span></li>
+              <li data-os="win"><span class="zh">混音：麦克风经 EQ 直出喇叭，讲话时音乐自动降低</span><span class="en">Mixer: the microphone to the speakers with EQ; the music dips while someone speaks</span></li>
+              <li><span class="zh">投影上的开场倒数</span><span class="en">Opening countdown on the projector</span></li>
+              <li><span class="zh">Cue：一个按钮执行一串动作，或翻到某一页自动执行</span><span class="en">Cues: one press for a sequence of steps, or by themselves at a slide</span></li>
+              <li data-os="win"><span class="zh">耳机预听：其他程序只在耳机里，观众听不到</span><span class="en">Headphone preview: other apps only in your headphones, not in the room</span></li>
+              <li><span class="zh">切换音频设备</span><span class="en">Switch the sound device</span></li>
+            </ul>
+            <div class="dl">
+              <a class="btn primary" data-os="win" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Standard-Setup-Windows.exe"><span class="zh">下载 Standard · Windows</span><span class="en">Download Standard · Windows</span></a>
+              <div class="two" data-os="mac">
+                <a class="btn primary" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Standard-Mac-AppleSilicon.dmg">Apple silicon</a>
+                <a class="btn" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Standard-Mac-Intel.dmg">Intel</a>
+              </div>
+              <p class="file" data-os="win">Stagio-Standard-Setup-Windows.exe · 113 MB</p>
+              <p class="file" data-os="mac">Stagio-Standard-Mac-….dmg · 121–128 MB</p>
+            </div>
+          </article>
+
+          <article class="ed">
+            <div class="ed-h"><h3><span>Stagio</span> Extra</h3><span class="tag" data-os="win">Beta 1.11</span><span class="tag" data-os="mac">Beta 1.10</span></div>
+            <p class="for"><span class="zh">你负责整场活动。</span><span class="en">You run the whole event.</span></p>
+            <p class="plus"><span class="zh">Standard 的全部，再加上</span><span class="en">Everything in Standard, and</span></p>
+            <ul>
+              <li><span class="zh">节目流程：按一下就切到下一段的文件、音乐和画面</span><span class="en">Run of show: one press goes to the next part's file, music and screen</span></li>
+              <li><span class="zh">每段剩多少时间、整场快了或慢了多少</span><span class="en">Time left in each part, and how far ahead or behind the event is</span></li>
+              <li><span class="zh">讲台提示屏：讲员的手机或平板，还能收到你发的讯息</span><span class="en">Stage display on the speaker's phone or tablet, with your messages</span></li>
+              <li><span class="zh">彩排和报告：每段、每页实际用了多久，哪段超时</span><span class="en">Rehearsal and reports: how long each part and slide really took</span></li>
+              <li data-os="win"><span class="zh">完整混音（AUX 输出、麦克风 EQ、混音场景）和完整耳机预听</span><span class="en">The full mixer (AUX output, microphone EQ, scenes) and the full headphone preview</span></li>
+            </ul>
+            <div class="dl">
+              <a class="btn primary" data-os="win" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Extra-Setup-Windows.exe"><span class="zh">下载 Extra · Windows</span><span class="en">Download Extra · Windows</span></a>
+              <div class="two" data-os="mac">
+                <a class="btn primary" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Extra-Mac-AppleSilicon.dmg">Apple silicon</a>
+                <a class="btn" href="https://github.com/Rojakiisme/stagio/releases/download/downloads/Stagio-Extra-Mac-Intel.dmg">Intel</a>
+              </div>
+              <p class="file" data-os="win">Stagio-Extra-Setup-Windows.exe · 113 MB</p>
+              <p class="file" data-os="mac">Stagio-Extra-Mac-….dmg · 121–128 MB</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="dl-help">
+          <div data-os="win"><b><span class="zh">需要什么</span><span class="en">What you need</span></b><span class="zh">Windows 10 或 11，PowerPoint 2016 或 Microsoft 365。</span><span class="en">Windows 10 or 11, with PowerPoint 2016 or Microsoft 365.</span></div>
+          <div data-os="mac"><b><span class="zh">需要什么</span><span class="en">What you need</span> <span class="tag warn"><span class="zh">测试版</span><span class="en">Test version</span></span></b><span class="zh">macOS 13 以上和 PowerPoint。还没在真的 Mac 上配合 PowerPoint 测试过，正式使用前请先试一次。</span><span class="en">macOS 13 or later, with PowerPoint. Not yet tested with PowerPoint on a real Mac: try it before an event.</span></div>
+          <div data-os="win"><b><span class="zh">Windows 会提醒一次</span><span class="en">Windows warns once</span></b><span class="zh">安装程序还没有代码签名：出现“Windows 已保护你的电脑”时，点“更多信息 → 仍要运行”。</span><span class="en">The installer is not code-signed yet: at “Windows protected your PC”, choose More info → Run anyway.</span></div>
+          <div data-os="mac"><b><span class="zh">哪一个 Mac？</span><span class="en">Which Mac?</span></b><span class="zh">苹果菜单 → 关于本机：写“芯片 Apple M…”选 Apple silicon，写“处理器 Intel”选 Intel。</span><span class="en">Apple menu → About This Mac: “Chip Apple M…” is Apple silicon, “Processor Intel” is Intel.</span></div>
+          <div><b><span class="zh">可以都装</span><span class="en">Install more than one</span></b><span class="zh">三个版本可以都装，设置、PIN 和 Cue 共用，同一时间开一个。从 OneDesk 升级：装同一个版本，设置都保留。</span><span class="en">All three can be installed; they share settings, PIN and cues, and one runs at a time. From OneDesk: install the same edition and everything stays.</span></div>
+        </div>
+
+        <details class="compare">
+          <summary><span class="zh">比较全部功能</span><span class="en">Compare every feature</span></summary>
+          <div class="table-wrap">
+            <table class="cmp">
+              <thead><tr><th></th><th>Lite</th><th>Standard</th><th>Extra</th></tr></thead>
+              <tbody>
+                <tr><td><span class="zh">投影片：Program、Preview、备注、计时、黑屏/白屏、拖动调整顺序</span><span class="en">Slides: program, preview, notes, timers, black/white, drag to reorder</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">手机遥控、蓝牙遥控（Android）</span><span class="en">Phone remote, Bluetooth remote (Android)</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">Stagio Wi-Fi（没有网络也能连手机）</span><span class="en">Stagio Wi-Fi (phones connect without a network)</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">开场前检查</span><span class="en">Check before the event</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">投影片里的视频：播放、暂停、剩余时间</span><span class="en">Videos in slides: play, pause, time left</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">编辑窗口不跟着放映跳页</span><span class="en">The editing window stays on its slide</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">让翻页很慢的文件变快</span><span class="en">Speed up slow files</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">投影模式、系统音量和静音</span><span class="en">Projector mode, system volume and mute</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="mac"><td><span class="zh">复制/扩展屏幕、系统音量和静音</span><span class="en">Duplicate / extend, system volume and mute</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">放映在哪个屏幕、隐藏演示者视图</span><span class="en">Show slides on, hide the presenter view</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">音乐和淡入淡出</span><span class="en">Music and fades</span><span class="dim" data-os="mac"><span class="zh">（“音乐”App、Spotify）</span><span class="en"> (Music app, Spotify)</span></span></td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">切换音频设备</span><span class="en">Sound device</span></td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">Cue</span><span class="en">Cues</span></td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">开场倒数</span><span class="en">Opening countdown</span></td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">混音</span><span class="en">Mixer</span></td><td class="n">–</td><td><span class="zh">基本</span><span class="en">Basic</span></td><td><span class="zh">完整</span><span class="en">Full</span></td></tr>
+                <tr data-os="win"><td><span class="zh">耳机预听</span><span class="en">Headphone preview</span></td><td class="n">–</td><td><span class="zh">基本</span><span class="en">Basic</span></td><td><span class="zh">完整</span><span class="en">Full</span></td></tr>
+                <tr><td><span class="zh">节目流程、每段剩余时间、整场快慢</span><span class="en">Run of show, time left, ahead / behind</span></td><td class="n">–</td><td class="n">–</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">讲台提示屏和讯息</span><span class="en">Stage display and messages</span></td><td class="n">–</td><td class="n">–</td><td class="y">✓</td></tr>
+                <tr><td><span class="zh">彩排和活动报告</span><span class="en">Rehearsal and event reports</span></td><td class="n">–</td><td class="n">–</td><td class="y">✓</td></tr>
+                <tr data-os="win"><td><span class="zh">版本</span><span class="en">Version</span></td><td>1.9</td><td>1.10</td><td>1.11</td></tr>
+                <tr data-os="mac"><td><span class="zh">版本（测试版）</span><span class="en">Version (test)</span></td><td>1.9</td><td>1.9</td><td>1.10</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="band" id="install">
+      <div class="wrap">
+        <div class="sec-top">
+          <div>
+            <p class="label"><span class="lamp ok"></span><span class="zh">安装</span><span class="en">Install</span></p>
+            <h2 class="sec-h"><span class="zh">三步，几分钟就能用</span><span class="en">Three steps, a few minutes</span></h2>
+          </div>
+          <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+        </div>
+
+        <div class="install3" data-os="win">
+          <div class="istep">
+            <h3><span class="zh">打开安装程序</span><span class="en">Run the installer</span></h3>
+            <p><span class="zh">双击下载的文件，Stagio 会装好并自己打开。</span><span class="en">Double-click the file you downloaded; Stagio installs and opens.</span></p>
+            <p class="shot-mini"><span class="zh">看到“Windows 已保护你的电脑”？点 <b>更多信息</b> → <b>仍要运行</b>。</span><span class="en">“Windows protected your PC”? Choose <b>More info</b> → <b>Run anyway</b>.</span></p>
+          </div>
+          <div class="istep">
+            <h3><span class="zh">让手机连得进来</span><span class="en">Let phones in</span></h3>
+            <p><span class="zh">Windows 防火墙询问时，<b>专用网络</b>和<b>公用网络</b>都勾上，手机在家里和场地都连得上。</span><span class="en">When Windows Firewall asks, tick both <b>private</b> and <b>public</b> networks, so phones connect at home and at the venue.</span></p>
+            <p class="shot-mini"><span class="zh">漏掉了？Stagio 的 Remote 窗口有 <b>Allow Stagio on this network…</b>，一下就修好。</span><span class="en">Missed it? The Remote window in Stagio has <b>Allow Stagio on this network…</b> to fix it in one go.</span></p>
+          </div>
+          <div class="istep">
+            <h3><span class="zh">用手机扫码</span><span class="en">Scan with your phone</span></h3>
+            <p><span class="zh">打开你的投影片（手边没有？按 <b>Try with sample slides</b>），在 Stagio 点 <b>Remote</b>，用手机相机扫二维码。</span><span class="en">Open your presentation (none at hand? <b>Try with sample slides</b>), click <b>Remote</b> in Stagio and scan the code with the phone's camera.</span></p>
+            <p class="shot-mini"><span class="zh">选“加到主屏幕”，以后像 App 一样打开。</span><span class="en">Choose “Add to Home Screen” and it opens like an app from then on.</span></p>
+          </div>
+        </div>
+        <details class="trouble" data-os="win">
+          <summary><span class="zh">没有照这样走？</span><span class="en">Something different happened?</span></summary>
+          <ul>
+            <li><span class="zh"><b>双击后没反应</b>或提示无法访问：防毒软件还在检查这个新文件，等几分钟再试。</span><span class="en"><b>Nothing happens</b>, or “can't access”: antivirus software is still checking the new file. Try again in a few minutes.</span></li>
+            <li><span class="zh"><b>手机连不上</b>：手机和电脑要连同一个 Wi-Fi；Stagio 的 Remote 窗口和 Check 会说是不是防火墙挡住了。</span><span class="en"><b>The phone can't connect</b>: phone and computer must be on the same Wi-Fi; Stagio's Remote window and Check say when the firewall is in the way.</span></li>
+            <li><span class="zh"><b>没有 Wi-Fi</b>：用 Stagio Wi-Fi，电脑开自己的网络，扫一个码加入、再扫一个码打开 Stagio。</span><span class="en"><b>No Wi-Fi</b>: Stagio Wi-Fi. The computer opens its own network; scan one code to join it and one to open Stagio.</span></li>
+            <li><span class="zh"><b>连线没有加密</b>（本地网络上的 HTTP）：请用你信任的 Wi-Fi，或 Stagio Wi-Fi（有自己的密码）。<a href="privacy.html">隐私说明</a></span><span class="en"><b>The connection is not encrypted</b> (HTTP on the local network): use a Wi-Fi you trust, or Stagio Wi-Fi (it has its own password). <a href="privacy.html">Privacy</a></span></li>
+          </ul>
+        </details>
+
+        <div class="install3" data-os="mac">
+          <div class="istep">
+            <h3><span class="zh">拖到“应用程序”</span><span class="en">Drag to Applications</span></h3>
+            <p><span class="zh">打开下载的文件，把 Stagio 拖到“应用程序”。</span><span class="en">Open the file you downloaded and drag Stagio to Applications.</span></p>
+            <p class="shot-mini"><span class="zh">第一次打开：在“应用程序”里按住 <b>Control</b> 点它 → <b>打开</b>（没有 Apple 签名）。</span><span class="en">First start: <b>Control</b>-click the app in Applications → <b>Open</b> (it is not signed by Apple).</span></p>
+          </div>
+          <div class="istep">
+            <h3><span class="zh">允许它控制</span><span class="en">Allow it to control</span></h3>
+            <p><span class="zh">macOS 询问时，允许 Stagio 控制 PowerPoint 和音乐程序（“音乐”或 Spotify）。</span><span class="en">When macOS asks, allow Stagio to control PowerPoint and your music app (Music or Spotify).</span></p>
+            <p class="shot-mini"><span class="zh">投影画面实时截取需要 macOS 14 以上，第一次用时允许<b>屏幕录制</b>。</span><span class="en">The live projector picture needs macOS 14 and the <b>Screen Recording</b> permission.</span></p>
+          </div>
+          <div class="istep">
+            <h3><span class="zh">用手机扫码</span><span class="en">Scan with your phone</span></h3>
+            <p><span class="zh">打开你的投影片（手边没有？按 <b>Try with sample slides</b>），在 Stagio 点 <b>Remote</b>，用手机相机扫二维码。</span><span class="en">Open your presentation (none at hand? <b>Try with sample slides</b>), click <b>Remote</b> in Stagio and scan the code with the phone's camera.</span></p>
+            <p class="shot-mini"><span class="zh">没有 Wi-Fi：打开手机热点，让 Mac 连上，再扫码。</span><span class="en">No Wi-Fi: turn on the phone's hotspot, join it from the Mac, then scan.</span></p>
+          </div>
+        </div>
+        <details class="trouble" data-os="mac">
+          <summary><span class="zh">没有照这样走？</span><span class="en">Something different happened?</span></summary>
+          <ul>
+            <li><span class="zh"><b>提示“已损坏”</b>：在“终端”执行 <code>xattr -cr "/Applications/Stagio Standard.app"</code>（换成你装的版本）。</span><span class="en"><b>It says “damaged”</b>: run <code>xattr -cr "/Applications/Stagio Standard.app"</code> in Terminal, with your edition's name.</span></li>
+            <li><span class="zh"><b>还在测试</b>：Settings → About → Run Mac check 会整理出要回报的资料。</span><span class="en"><b>Still being tested</b>: Settings → About → Run Mac check collects what to report.</span></li>
+            <li><span class="zh"><b>Mac 上没有</b>：混音、耳机预听、Stagio Wi-Fi、加速慢文件（不需要）、选放映屏幕和隐藏演示者视图。投影模式只有复制和扩展。</span><span class="en"><b>Not on the Mac</b>: the mixer, headphone preview, Stagio Wi-Fi, speeding up slow files (not needed), Show slides on and hiding the presenter view. Projector mode: Duplicate and Extend only.</span></li>
+          </ul>
+        </details>
+
+        <div class="next-step">
+          <p><b><span class="zh">装好了？</span><span class="en">Installed?</span></b> <span class="zh">跟着 30 分钟的教学走一遍，活动当天就不慌。</span><span class="en">Go through the 30-minute tutorial once and the day of the event is calm.</span></p>
+          <a class="btn primary" href="tutorial/" data-guide="tutorial/"><span class="zh">开始教学</span><span class="en">Start the tutorial</span> <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="learn">
+      <div class="wrap">
+        <p class="label"><span class="lamp ok"></span><span class="zh">学习</span><span class="en">Learn</span></p>
+        <h2 class="sec-h"><span class="zh">从第一次打开，到活动当天</span><span class="en">From the first start to the day of the event</span></h2>
+        <p class="sec-lead"><span class="zh">教学和使用说明在同一个地方，一个目录、一个搜索。</span><span class="en">The tutorial and the guide in one place, with one contents list and one search.</span></p>
+        <div class="learn-cards">
+          <a class="lcard main" href="tutorial/" data-guide="tutorial/">
+            <span class="k"><span class="zh">教学 · 30 分钟</span><span class="en">Tutorial · 30 minutes</span></span>
+            <h3><span class="zh">第一次用 Stagio</span><span class="en">Your first time with Stagio</span></h3>
+            <ol>
+              <li><span class="zh">安装和第一次打开</span><span class="en">Install and first start</span></li>
+              <li><span class="zh">认识主控台</span><span class="en">The console</span></li>
+              <li><span class="zh">放投影片</span><span class="en">Run the slides</span></li>
+              <li><span class="zh">连接手机</span><span class="en">Connect a phone</span></li>
+              <li><span class="zh">用手机控制</span><span class="en">Run it from the phone</span></li>
+              <li><span class="zh">音乐</span><span class="en">Music</span></li>
+              <li>Cue</li>
+              <li><span class="zh">倒数和节目流程</span><span class="en">Countdown and run of show</span></li>
+              <li><span class="zh">活动中改投影片</span><span class="en">Editing during the event</span></li>
+              <li><span class="zh">彩排清单</span><span class="en">Rehearsal checklist</span></li>
+            </ol>
+            <span class="go"><span class="zh">开始 →</span><span class="en">Start →</span></span>
+          </a>
+          <a class="lcard" href="guide/" data-guide="guide/">
+            <span class="k"><span class="zh">使用说明</span><span class="en">Guide</span></span>
+            <h3><span class="zh">每个功能怎么用</span><span class="en">Every feature, explained</span></h3>
+            <p><span class="zh">主控台、手机遥控、音乐、混音、Cue、节目流程、提示屏、键盘快捷键和常见问题。</span><span class="en">The console, phone remote, music, mixer, cues, run of show, stage display, keyboard shortcuts and troubleshooting.</span></p>
+            <span class="go"><span class="zh">打开 →</span><span class="en">Open →</span></span>
+          </a>
+          <a class="lcard" href="guide/" data-guide="guide/" data-hash="#video">
+            <span class="k"><span class="zh">视频 · 1:47</span><span class="en">Video · 1:47</span></span>
+            <h3><span class="zh">两分钟看懂 Stagio</span><span class="en">Stagio in two minutes</span></h3>
+            <p><span class="zh">一场活动从头到尾，在 Windows 上实际操作。</span><span class="en">An event from start to finish, on Windows.</span></p>
+            <span class="go"><span class="zh">播放 →</span><span class="en">Play →</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="open">
+      <div class="wrap open">
+        <div>
+          <p class="label"><span class="lamp ok"></span><span class="zh">价格</span><span class="en">Price</span></p>
+          <h2 class="sec-h"><span class="zh">测试期间免费</span><span class="en">Free during the beta</span></h2>
+          <p><span class="zh">Stagio 还在测试阶段，三个版本都免费，装几台电脑、用在什么活动都可以。测试结束后 Lite 继续免费；如果 Standard 或 Extra 以后要收费，会先在这里说明，已经装好的测试版也可以继续免费用。</span><span class="en">Stagio is in beta: all three editions are free, on as many computers and at as many events as you like. Lite stays free after the beta. If Standard or Extra later need a paid licence, it will be announced here first, and the betas you already have stay free to use.</span></p>
+          <p><span class="zh">它配合你已经有的东西：PowerPoint 和你的音乐播放程序。不用账号，也不上云端；手机通过你自己的网络连到电脑。用了觉得哪里好、哪里不好，都请告诉我们。</span><span class="en">It works with what you already have: PowerPoint and your music player. No accounts and nothing in the cloud; phones talk to your computer over your own network. Tell us what works for you and what doesn't.</span></p>
+          <p class="dim"><span class="zh">安装程序在 GitHub 上自动打包。目前还没有代码签名，所以 Windows 和 macOS 第一次会提醒；每个文件的 SHA-256 都在发布页上，可以核对。</span><span class="en">The installers are built on GitHub. They are not code-signed yet, so Windows and macOS warn the first time; the SHA-256 of every file is on the release page to compare.</span></p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://github.com/Rojakiisme/stagio/issues"><span class="zh">回报问题或建议</span><span class="en">Report a problem or idea</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="https://github.com/Rojakiisme/stagio/releases/tag/downloads"><span class="zh">下载文件和 SHA-256</span><span class="en">Files and SHA-256</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="privacy.html"><span class="zh">隐私：资料存在哪里</span><span class="en">Privacy: where your data stays</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="remote/"><span class="zh">蓝牙遥控（Android）</span><span class="en">Bluetooth remote (Android)</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span class="dim">Stagio · Windows: Lite 1.9 · Standard 1.10 · Extra 1.11 · Mac (<span class="zh">测试版</span><span class="en">test</span>): Lite 1.9 · Standard 1.9 · Extra 1.10</span>
+      <span class="links">
+        <a href="https://github.com/Rojakiisme/stagio/releases"><span class="zh">所有版本</span><span class="en">All versions</span></a>
+        <a href="https://github.com/Rojakiisme/stagio/issues"><span class="zh">回报问题</span><span class="en">Report a problem</span></a>
+        <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+        <a href="https://github.com/Rojakiisme/stagio/blob/main/LICENSE"><span class="zh">授权条款</span><span class="en">Licence</span></a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

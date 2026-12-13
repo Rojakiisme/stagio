@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f5f6" media="(prefers-color-scheme: light)">
+  <title>Stagio · Privacy</title>
+  <meta name="description" content="What Stagio keeps on your computer, what travels on your network, and what reaches the internet (nothing from the app).">
+  <link rel="canonical" href="https://rojakiisme.github.io/stagio/privacy.html">
+  <!-- What chat apps and social sites show when this page is shared. The picture: design/share/ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stagio">
+  <meta property="og:title" content="Stagio · Privacy">
+  <meta property="og:description" content="What Stagio keeps on your computer, what travels on your network, and what reaches the internet (nothing from the app).">
+  <meta property="og:url" content="https://rojakiisme.github.io/stagio/privacy.html">
+  <meta property="og:image" content="https://rojakiisme.github.io/stagio/img/share-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stagio's console with the slides, the music and the cues, and the same show on a phone">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="icons/favicon.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css?v=20261212">
+  <script src="prefs.js?v=20261212"></script>
+  <script src="site.js?v=20261212" defer></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="./"><img src="icons/icon-192.png" alt="" width="28" height="28"><picture><source srcset="icons/wordmark-ink.svg" media="(prefers-color-scheme: light)"><img class="wm" src="icons/wordmark.svg" alt="Stagio" width="62" height="20"></picture></a>
+      <nav class="topnav" aria-label="Site">
+        <a href="./#download"><span class="zh">下载</span><span class="en">Download</span></a>
+        <a href="tutorial/" data-guide="tutorial/"><span class="zh">学习</span><span class="en">Learn</span></a>
+        <a class="ext" href="https://github.com/Rojakiisme/stagio">GitHub</a>
+        <button class="langbtn" type="button" data-lang-toggle>English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <p class="label"><span class="zh">隐私</span><span class="en">Privacy</span></p>
+    <h1><span class="zh">你的活动留在你的电脑上</span><span class="en">Your events stay on your computer</span></h1>
+    <p class="lead"><span class="zh">Stagio 完全在你的电脑上运行：不需要账号，不上云端，没有统计或追踪；除非你自己打开“有新版本时告诉我”，否则不会检查更新。除非你自己把文件发出去，关于你的活动的任何资料都不会离开这台电脑。</span><span class="en">Stagio runs entirely on your computer: no account, no cloud, no analytics or tracking, and it checks for updates only if you turn that on. Nothing about your events leaves the computer unless you send it yourself.</span></p>
+
+    <h2><span class="zh">留在电脑上的资料</span><span class="en">What Stagio keeps on your computer</span></h2>
+    <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+    <div class="table-wrap">
+      <table class="plain">
+        <thead><tr><th><span class="zh">资料</span><span class="en">What</span></th><th><span class="zh">内容</span><span class="en">Holds</span></th><th><span class="zh">位置</span><span class="en">Where</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="zh">设置</span><span class="en">Settings</span></td><td><span class="zh">PIN、提示屏 PIN、每台已配对设备钥匙的哈希值（不是钥匙本身）、设备种类和最后使用时间、Cue、节目流程（含文件路径）、最近打开的文件、Stagio Wi-Fi 的名称和密码</span><span class="en">The PIN and stage PIN, a hash of each paired device's key (not the key itself), the kind of each device and when it was last used, cues, runs of show (with their file paths), recent files, the Stagio Wi-Fi name and password</span></td><td><span data-os="win"><code>%APPDATA%\OneDesk\config.json</code></span><span data-os="mac"><code>~/Library/Application Support/OneDesk/config.json</code></span></td></tr>
+          <tr><td><span class="zh">日志</span><span class="en">Log</span></td><td><span class="zh">启动、错误和警告，用来排查问题；不写入 PIN</span><span class="en">Start-ups, errors and warnings, for troubleshooting; the PIN is not written into it</span></td><td><span data-os="win"><code>%APPDATA%\OneDesk\stagio.log</code></span><span data-os="mac"><code>~/Library/Application Support/OneDesk/stagio.log</code></span></td></tr>
+          <tr><td><span class="zh">投影片图片</span><span class="en">Slide pictures</span></td><td><span class="zh">缩略图的缓存，可以随时删除，会重新生成</span><span class="en">A cache of the thumbnails; delete it any time, it is made again</span></td><td><span data-os="win"><code>%USERPROFILE%\.onedesk\thumbs</code></span><span data-os="mac"><code>~/Library/Caches/Stagio/thumbs</code></span></td></tr>
+          <tr data-os="win"><td><span class="zh">之前的版本</span><span class="en">Earlier versions</span></td><td><span class="zh">加速文件之前，原来的文件会先复制一份，方便还原</span><span class="en">Before a file is sped up, it is copied first, so it can be put back</span></td><td><code>%APPDATA%\OneDesk\backups</code></td></tr>
+          <tr><td><span class="zh">示范投影片</span><span class="en">Sample slides</span></td><td><span class="zh">按 Try with sample slides 后复制的两份示范文件</span><span class="en">The two sample files, once you press Try with sample slides</span></td><td><span data-os="win"><code>%APPDATA%\OneDesk\demo</code></span><span data-os="mac"><code>~/Library/Application Support/OneDesk/demo</code></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="dim"><span class="zh">卸载 Stagio 会保留这些资料（三个版本共用，换版本时设置都还在）。要全部删除，卸载后再删掉上面这些文件夹。</span><span class="en">Uninstalling Stagio keeps these (the three editions share them, so switching keeps your settings). To remove everything, delete these folders after uninstalling.</span></p>
+
+    <h2><span class="zh">在你的网络上传送的</span><span class="en">What travels on your network</span></h2>
+    <ul>
+      <li><span class="zh">手机、平板和讲台提示屏通过本地 Wi-Fi 连到电脑：投影片图片、备注、计时。每个请求都有签名，设备自己的钥匙从不在网络上传送，所以同一个网络上的人控制不了 Stagio，也不能重放录下的请求。但连线是<b>没有加密的 HTTP</b>，他们有可能看到手机收到的内容（投影片图片、备注、状态）。请用你信任的网络，或者用 Stagio Wi-Fi（Windows，有自己的密码）。</span><span class="en">Phones, tablets and stage displays talk to the computer over the local Wi-Fi: slide pictures, notes, timers. Every request is signed and the device's own key never travels, so someone on the same network can't control Stagio or replay what they recorded. But the connection is <b>plain HTTP, not encrypted</b>: they could see what the phones are shown (slide pictures, notes, the state). Use a network you trust, or Stagio Wi-Fi (Windows; it has its own password).</span></li>
+      <li><span class="zh">蓝牙遥控通过蓝牙传送指令，每个指令都有签名，钥匙和 PIN 都不会通过蓝牙传送。电脑上的蓝牙二维码把钥匙放在网址的 # 后面：这部分只留在手机里，不会传到网站。</span><span class="en">The Bluetooth remote sends its commands over Bluetooth, each signed; neither the key nor the PIN goes over the air. The Bluetooth code on the computer puts the key after # in the address: that part stays on the phone and is never sent to the web site.</span></li>
+      <li><span class="zh">Stagio Wi-Fi：电脑有网络时，它就是 Windows 自己的“移动热点”（名称和密码沿用 Windows 设置里的），连上的手机也能上网，用的是这台电脑的网络。</span><span class="en">Stagio Wi-Fi: when the computer has internet it is Windows' own Mobile hotspot (with the name and password set in Windows), and phones on it use the computer's internet.</span></li>
+    </ul>
+
+    <h2><span class="zh">会连到互联网的</span><span class="en">What reaches the internet</span></h2>
+    <ul>
+      <li><span class="zh"><b>Stagio 程序本身：不会</b>，它不连任何网上服务。唯一的例外是你在 Settings → About 自己打开 <b>Tell me when a new version is out</b>（默认关闭）：之后它每天一次，从 GitHub 上的下载发布页读取一个很小的文件 versions.json（只有版本号）。除了这个请求本身，不送出任何东西；GitHub 会看到这台电脑的互联网地址，和浏览任何网站一样。它从不自己安装任何东西。</span><span class="en"><b>The Stagio app: nothing</b>; it talks to no online service. The one exception is if you turn on <b>Tell me when a new version is out</b> in Settings → About (off by default): then, once a day, it reads one small file, versions.json (version numbers only), from the download release on GitHub. Nothing is sent but the request itself; GitHub sees this computer's internet address, as with any website. It never installs anything by itself.</span></li>
+      <li><span class="zh">蓝牙遥控的网页，第一次是手机从 GitHub Pages 打开的，之后可以离线使用。</span><span class="en">The Bluetooth remote page is opened by the phone from GitHub Pages the first time; after that it works offline.</span></li>
+      <li><span class="zh">这个网站、使用说明和下载文件由 GitHub 提供，GitHub 可能保存访问记录（见 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 的隐私声明</a>）。这个网站本身不用 Cookie，也没有统计；它只在你的浏览器里记住你选的语言和 Windows / Mac。</span><span class="en">This site, the guide and the downloads are served by GitHub, which may keep access logs (see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>). The site itself sets no cookies and has no analytics; it only remembers your language and Windows / Mac choice in your browser.</span></li>
+    </ul>
+
+    <h2><span class="zh">诊断资料</span><span class="en">Diagnostics</span></h2>
+    <p><span class="zh">只有在你按 Settings → About → <b>Save diagnostics</b> 时才会产生，存成你电脑上的一个文本文件，直到你自己把它发出去。PIN、钥匙、配对码、Wi-Fi 密码和你的用户名都已去掉；发送前请先看一遍。</span><span class="en">Only made when you press Settings → About → <b>Save diagnostics</b>: a text file on your computer, until you send it yourself. The PIN, keys, pairing codes, the Wi-Fi password and your user name are taken out; read it before you send it.</span></p>
+
+    <h2><span class="zh">问题</span><span class="en">Questions</span></h2>
+    <p><span class="zh">在 <a href="https://github.com/Rojakiisme/stagio/issues">GitHub</a> 上提问。安全问题请私下回报（见 <a href="https://github.com/Rojakiisme/stagio/blob/main/SECURITY.md">SECURITY.md</a>）。</span><span class="en">Ask on <a href="https://github.com/Rojakiisme/stagio/issues">GitHub</a>. Report security problems privately (see <a href="https://github.com/Rojakiisme/stagio/blob/main/SECURITY.md">SECURITY.md</a>).</span></p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span class="dim">Stagio</span>
+      <span class="links">
+        <a href="./"><span class="zh">下载</span><span class="en">Download</span></a>
+        <a href="https://github.com/Rojakiisme/stagio/blob/main/LICENSE"><span class="zh">授权条款</span><span class="en">Licence</span></a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

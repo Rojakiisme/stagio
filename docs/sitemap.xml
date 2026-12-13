@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The pages for search engines. Submitted once in Google Search Console; update lastmod when a page changes a lot. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://rojakiisme.github.io/stagio/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://rojakiisme.github.io/stagio/tutorial/</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rojakiisme.github.io/stagio/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://rojakiisme.github.io/stagio/tutorial/zh.html"/>
+  </url>
+  <url>
+    <loc>https://rojakiisme.github.io/stagio/tutorial/zh.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rojakiisme.github.io/stagio/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://rojakiisme.github.io/stagio/tutorial/zh.html"/>
+  </url>
+  <url>
+    <loc>https://rojakiisme.github.io/stagio/guide/</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rojakiisme.github.io/stagio/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://rojakiisme.github.io/stagio/guide/zh.html"/>
+  </url>
+  <url>
+    <loc>https://rojakiisme.github.io/stagio/guide/zh.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rojakiisme.github.io/stagio/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://rojakiisme.github.io/stagio/guide/zh.html"/>
+  </url>
+  <url><loc>https://rojakiisme.github.io/stagio/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
+</urlset>

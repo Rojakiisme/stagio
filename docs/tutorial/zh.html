@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-Hans" data-only="zh" data-other="./">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f5f6" media="(prefers-color-scheme: light)">
+  <title>Stagio 上手教学：30 分钟学会</title>
+  <meta name="description" content="Stagio 上手教学：跟着做一遍，约 30 分钟。安装、放投影片、连接手机、在手机上控制、音乐、Cue、开场倒数，再用一份彩排清单在活动前练一次。">
+  <link rel="canonical" href="https://rojakiisme.github.io/stagio/tutorial/zh.html">
+  <link rel="alternate" hreflang="en" href="https://rojakiisme.github.io/stagio/tutorial/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://rojakiisme.github.io/stagio/tutorial/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://rojakiisme.github.io/stagio/tutorial/">
+  <!-- What chat apps and social sites show when this page is shared. The picture: design/share/ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stagio">
+  <meta property="og:title" content="Stagio 上手教学：30 分钟学会">
+  <meta property="og:description" content="Stagio 上手教学：跟着做一遍，约 30 分钟。安装、放投影片、连接手机、在手机上控制、音乐、Cue、开场倒数，再用一份彩排清单在活动前练一次。">
+  <meta property="og:url" content="https://rojakiisme.github.io/stagio/tutorial/zh.html">
+  <meta property="og:image" content="https://rojakiisme.github.io/stagio/img/share-zh.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stagio 主控台上的投影片、音乐和 Cue，手机上是同一场节目">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../icons/favicon.png">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../site.css?v=20261212">
+  <script src="../prefs.js?v=20261212"></script>
+  <script src="../site.js?v=20261212" defer></script>
+</head>
+<body class="guide">
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../icons/icon-192.png" alt="" width="28" height="28"><picture><source srcset="../icons/wordmark-ink.svg" media="(prefers-color-scheme: light)"><img class="wm" src="../icons/wordmark.svg" alt="Stagio" width="62" height="20"></picture></a>
+      <nav class="topnav" aria-label="网站">
+        <a href="../#download">下载</a>
+        <a href="../tutorial/zh.html" aria-current="page">学习</a>
+        <a class="ext" href="https://github.com/Rojakiisme/stagio">GitHub</a>
+        <button class="langbtn" type="button" data-lang-toggle>English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="g-hero" id="top">
+      <div>
+        <nav class="learn-tabs" aria-label="学习"><a href="zh.html" aria-current="page">教学</a><a href="../guide/zh.html">使用说明</a><a href="../guide/zh.html#video">视频 · 1:47</a></nav>
+        <h1>第一次用 Stagio</h1>
+        <p class="lead">跟着做一遍，大约 30 分钟。做完以后，你能一个人在电脑或手机上控制一场活动的投影片、音乐和投影。</p>
+        <p>最好用这次活动真正要放的投影片来练，在活动前一两天，用当天的电脑练。每一课最后有一个“试一试”：做到了再往下。要查某个功能的细节，看<a href="../guide/zh.html">使用说明</a>。</p>
+        <div class="os-pick">
+          <span class="label">这份教学适用于</span>
+          <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+        </div>
+      </div>
+      <div>
+        <div class="box">
+          <h3>开始之前准备好</h3>
+          <ul class="ticks">
+            <li>一台装了 PowerPoint 的电脑<span data-os="win">（Windows 10 或 11）</span><span data-os="mac">（macOS 13 以上）</span></li>
+            <li>一份投影片，最好是这次活动的那份</li>
+            <li>一支手机，和电脑连<b>同一个 Wi-Fi</b></li>
+            <li>投影机或电视（没有也能练：放映会盖住电脑屏幕，用手机或键盘控制，按 Esc 结束）</li>
+            <li>Standard 和 Extra：电脑上一个平常放音乐的程序</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="g-layout">
+      <aside class="side" id="side">
+        <div class="side-tools">
+          <div class="search">
+            <input id="q" type="search" placeholder="搜索教学和使用说明" aria-label="搜索教学和使用说明" autocomplete="off" spellcheck="false">
+            <kbd>/</kbd><button class="clear" id="qClear" type="button">清除</button>
+          </div>
+          <button class="btn side-toggle" type="button" aria-expanded="false" aria-controls="sidePanel">目录</button>
+        </div>
+        <p class="search-info" id="qInfo" aria-live="polite"></p>
+        <div class="other-hits" id="otherHits" hidden></div>
+        <div class="side-panel" id="sidePanel">
+          <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+          <nav class="toc" id="toc" aria-label="目录">
+            <a href="#path">路线</a>
+            <a href="#install">1 · 安装和第一次打开</a>
+            <a href="#console">2 · 认识主控台</a>
+            <a href="#slides">3 · 放投影片</a>
+            <a href="#connect">4 · 连接手机</a>
+            <a href="#phone">5 · 用手机控制</a>
+            <a href="#music">6 · 音乐 <small>Std · Extra</small></a>
+            <a href="#cues">7 · Cue <small>Std · Extra</small></a>
+            <a href="#countdown">8 · 倒数和节目流程 <small>Std · Extra</small></a>
+            <a href="#edit">9 · 活动中改投影片</a>
+            <a href="#rehearse">10 · 彩排清单</a>
+            <a href="#trouble">出问题时</a>
+          </nav>
+          <div class="toc-other" id="tocOther" data-src="../guide/zh.html" data-name="使用说明"></div>
+          <div class="side-foot"><a href="#top">↑ 回到顶部</a> · <a href="../guide/zh.html">使用说明</a></div>
+        </div>
+      </aside>
+
+      <div class="g-body">
+        <p class="no-results" id="noResults" hidden>没有找到。换个词试试，或按 Esc 清除搜索。</p>
+
+        <section id="path">
+          <h2>路线</h2>
+          <p>Lite 做第 1–5、9、10 课就够了。Standard 加第 6–8 课的音乐、Cue 和倒数。Extra 全部都做，第 8 课还有节目流程和讲台提示屏。</p>
+          <ol class="t-path">
+            <li><a href="#install">安装和第一次打开<small>5 分钟</small></a></li>
+            <li><a href="#console">认识主控台<small>3 分钟</small></a></li>
+            <li><a href="#slides">放投影片<small>5 分钟</small></a></li>
+            <li><a href="#connect">连接手机<small>3 分钟</small></a></li>
+            <li><a href="#phone">用手机控制<small>5 分钟</small></a></li>
+            <li><a href="#music">音乐<small>Standard · Extra</small></a></li>
+            <li><a href="#cues">Cue<small>Standard · Extra</small></a></li>
+            <li><a href="#countdown">倒数和节目流程<small>Standard · Extra</small></a></li>
+            <li><a href="#edit">活动中改投影片<small>3 分钟</small></a></li>
+            <li><a href="#rehearse">彩排清单<small>活动前一两天</small></a></li>
+          </ol>
+        </section>
+
+        <section id="install">
+          <h2>1 · 安装和第一次打开</h2>
+          <div class="t-meta"><span class="tag">5 分钟</span><span class="tag">所有版本</span></div>
+          <ol class="steps">
+            <li>在<a href="../#download">下载页</a>选版本。<b>Lite</b>：自己讲自己投影片的人。<b>Standard</b>：一个人在后面控投影片、音乐和投影。<b>Extra</b>：负责整场活动的人（节目流程、讲台提示屏、混音）。不确定就选 Standard。</li>
+            <li data-os="win">打开下载的安装程序。出现“Windows 已保护你的电脑”时，点<b>更多信息 → 仍要运行</b>。双击没反应的话，是防毒软件还在检查新文件，等几分钟再试。</li>
+            <li data-os="mac">打开 .dmg，把 Stagio 拖到“应用程序”。第一次打开时按住 Control 点它 → <b>打开</b>。macOS 问能不能控制 PowerPoint 和音乐程序时，选<b>好</b>。</li>
+            <li data-os="win"><b>Windows 防火墙问 Stagio 能不能使用网络时，“专用网络”和“公用网络”两个都勾上</b>，再按允许。这是手机能不能连上的关键：在家里通常是专用网络，到了教会、学校、酒店，Wi-Fi 常常是公用网络。只勾一个，就会出现“在家能连，到场地连不上”。勾错了也不要紧，第 4 课会教你怎么修。</li>
+            <li data-os="mac">macOS 防火墙问是否允许 Stagio 接受传入连接时，选<b>允许</b>。</li>
+          </ol>
+          <div class="try"><b>试一试</b><p>Stagio 打开了，左上角写着你装的版本（例如 Stagio Standard）。</p></div>
+        </section>
+
+        <section id="console">
+          <h2>2 · 认识主控台</h2>
+          <div class="t-meta"><span class="tag">3 分钟</span><span class="tag">所有版本</span></div>
+          <p>电脑上的 Stagio 就是控台。从上到下：</p>
+          <ul>
+            <li><b>顶栏</b>：左边三个状态灯，<b>PPT</b>（PowerPoint）、<b>Music</b>（音乐程序）、<b>Link</b>（连线）；绿色表示没问题。右边是 <b>Check</b>（开场前检查）、<b>Countdown</b>（倒数）、<b>Stage</b>（讲台提示屏）、<b>Remote</b>（连接手机）、<b>Settings</b> 和时钟。版本没有的功能不会出现。</li>
+            <li><b>Slides</b>：<b>Program</b> 是投影上现在的画面，<b>Preview</b> 是下一页，旁边是备注。下面是 <b>Prev · Black · White · Next</b>，再下面是所有投影片的缩略图。</li>
+            <li><b>Music</b> 和 <b>Output</b>（右边）：放歌、淡入淡出、音量、音频设备、投影模式。</li>
+            <li><b>Cues</b>（底部）：一按就做好几件事的按钮。Extra 的顶部还有 <b>Run</b> 栏，是节目流程。</li>
+          </ul>
+          <div class="try"><b>试一试</b><p>按键盘上的 <code>?</code>，看所有快捷键。最常用的：<code>→</code> 下一页、<code>←</code> 上一页、<code>B</code> 黑屏、<code>W</code> 白屏、<code>F5</code> 开始放映。</p></div>
+        </section>
+
+        <section id="slides">
+          <h2>3 · 放投影片</h2>
+          <div class="t-meta"><span class="tag">5 分钟</span><span class="tag">所有版本</span></div>
+          <ol class="steps">
+            <li>在 Slides 区上方的选单选你的文件。还没打开的话，按 <b>Open…</b> 选它。几秒后缩略图会出现（第一次可能要久一点，Stagio 在背后逐页画）。</li>
+            <li>按 <b>Start</b>（或 <code>F5</code>），从第 1 页开始放映。想从某一页开始：没在放映时，直接点那一页的缩略图。</li>
+            <li>用 <b>Next</b> / <b>Prev</b>、键盘的方向键或翻页笔翻页。<b>Black</b>（<code>B</code>）让投影变黑，例如祷告或讲员要大家看他时；再按一次回来。</li>
+            <li>放映中点任何一张缩略图，投影就跳到那一页。</li>
+            <li>按 <b>End show</b> 结束放映。</li>
+          </ol>
+          <p data-os="win">有视频的那一页：Program 下面的控制栏可以播放、暂停、从头播，并显示剩余时间（最后 10 秒变琥珀色）。勾选 <b>Next slide when the video ends</b>，视频播完就自动换页。</p>
+          <p data-os="win">接了投影机却看到 PowerPoint 自己的演示者视图盖住 Stagio：Settings → Projector → <b>PowerPoint presenter view</b> → <b>Hide</b>。投影机用<b>扩展（Extend）</b>：投影片在投影机上，Stagio 留在你的屏幕上。</p>
+          <div class="try"><b>试一试</b><p>开始放映，翻到第 3 页，按 <code>B</code> 黑屏再按一次回来，点第 1 页的缩略图跳回去，然后 End show。</p></div>
+        </section>
+
+        <section id="connect">
+          <h2>4 · 连接手机</h2>
+          <div class="t-meta"><span class="tag">3 分钟</span><span class="tag">所有版本</span></div>
+          <ol class="steps">
+            <li>手机连电脑的同一个 Wi-Fi。不是流动数据，也不是“访客”网络。</li>
+            <li>在电脑上按 <b>Remote</b>，用手机的<b>相机</b>扫二维码，打开链接（Safari 或 Chrome）。聊天软件的扫码有时打不开，用相机最稳。也可以输入窗口里的网址，再输入 6 位数 PIN。</li>
+            <li>照 Remote 窗口里的步骤把它<b>加到主屏幕</b>，以后像 App 一样从主屏幕打开，不用再扫。</li>
+            <li>第一次连上时，手机会带你走一遍 5 步的导览。以后想再看：<b>More → Quick tour</b>。</li>
+          </ol>
+          <h3>连不上的时候</h3>
+          <ul>
+            <li><b>手机</b>：连不上 10 秒后，顶部的红条会有 <b>Why?</b>，点开会列出要检查的事，包括这支手机上次连的 Wi-Fi 名称。修好后按 <b>Try again</b>。</li>
+            <li data-os="win"><b>电脑</b>：打开 <b>Remote</b>。如果 Windows 防火墙在这个网络挡住手机，窗口最上面会出现橙色的框：<b>Phones can't connect on this network</b>，并说明原因。按 <b>Allow Stagio on this network…</b>，在 Windows 的管理员提示里按“是”。Stagio 只开放它自己的端口（7300），而且只给本地网络。开场前检查（Check）也会列出这一项。</li>
+            <li><b>电脑换了网络</b>（或路由器给了新地址）：Remote 窗口会提醒，之前连着的手机要重新扫一次新的二维码。</li>
+            <li>还是不行：路由器可能把设备隔开了（“AP 隔离”）。改用 <span data-os="win">Stagio Wi-Fi、</span>手机热点或蓝牙，在 Remote → <i>No Wi-Fi…?</i> 里，详见<a href="../guide/zh.html#phone">使用说明</a>。</li>
+          </ul>
+          <div class="try"><b>试一试</b><p>手机上出现投影片的缩略图，左上角是绿色的 <b>OK</b>。把手机锁屏一分钟再打开：它会自己重新连上。</p></div>
+        </section>
+
+        <section id="phone">
+          <h2>5 · 用手机控制</h2>
+          <div class="t-meta"><span class="tag">5 分钟</span><span class="tag">所有版本</span></div>
+          <div class="pmap">
+            <div class="pm" aria-hidden="true">
+              <div><span class="ok">■ OK</span><span class="grow"></span><span class="chip">Awake</span><span>21:05</span><span class="pin">1</span></div>
+              <div class="prog">Program<span class="pin">2</span></div>
+              <div class="two"><span>Preview</span><span>Notes</span><span class="pin">3</span></div>
+              <div><span class="chip">Play</span><span class="chip">Fade out</span><span class="chip">Opening</span><span class="pin">4</span></div>
+              <div class="grid"><span></span><span></span><span></span><span></span><span></span><span></span><span class="pin">5</span></div>
+              <div class="start">Start show<span class="pin">6</span></div>
+              <div class="nav"><span class="on">Slides</span><span>Music</span><span>Output</span><span>Cues</span><span>More<i class="dot"></i></span><span class="pin">7</span></div>
+            </div>
+            <ol class="legend-list">
+              <li><b>顶栏</b>：连线状态（<b>OK</b> 或红色的 <b>LOST</b>）、<b>Awake</b>（屏幕是否保持亮着）、时钟。倒数进行中时这里也有 Countdown。</li>
+              <li><b>Program</b>：投影上现在的画面。</li>
+              <li><b>Preview</b>（下一页）和<b>备注</b>，A− / A+ 调字号。</li>
+              <li><b>快捷列</b>（Standard、Extra）：音乐的 Play、Fade out、Fade in，和每一个 Cue。放映中不用离开这一页。</li>
+              <li><b>所有投影片</b>：点一张先看大图，不会直接上投影。</li>
+              <li>没在放映时是大红色的 <b>Start show</b>；放映中变成 <b>Prev · Black · White · Next</b>。滚动时一直在底部。</li>
+              <li><b>分页</b>：Slides、Music、Output、Cues、<b>More</b>。More 旁边的橙色小点表示开场前检查有要看的项目。</li>
+            </ol>
+          </div>
+          <ol class="steps">
+            <li>按 <b>Start show</b> 开始放映，用底部的 <b>Next</b> / <b>Prev</b> 翻页。</li>
+            <li>想跳到别的页：点那一页的缩略图，会先出现<b>大图</b>，这时投影还没变。左右滑大图，或按 <b>Slide before</b> / <b>Slide after</b> 看前后几页。确定了才按 <b>Show this slide</b>（没在放映时是 <b>Start show here</b>）。点错了就按 <b>Close</b>。</li>
+            <li>音乐和 Cue 直接在快捷列按；更多控制在 <b>Music</b>、<b>Output</b>、<b>Cues</b> 分页，和电脑上的一样。</li>
+            <li><b>More</b> 里有：<b>Check</b>（开场前检查）、<b>Countdown</b>、<b>Stage display</b>、<b>Keep this screen on</b>、<b>Settings</b>、<b>Quick tour</b> 和完整的使用说明。</li>
+            <li>放映前打开 <b>More → Keep this screen on</b>，手机在讲台上或口袋里不会自己锁屏。</li>
+          </ol>
+          <div class="try"><b>试一试</b><p>只用手机：开始放映，翻两页，点第 5 页的缩略图，左右滑看第 4 和第 6 页，按 Show this slide，再按 Black 黑屏、按一次回来。</p></div>
+        </section>
+
+        <section id="music">
+          <h2>6 · 音乐 <span class="tag">Standard · Extra</span></h2>
+          <div class="t-meta"><span class="tag">3 分钟</span></div>
+          <ol class="steps">
+            <li>在电脑上平常放音乐的程序里放一首歌<span data-os="win">（音乐 App、媒体播放器或浏览器都可以）</span><span data-os="mac">（“音乐”App 或 Spotify）</span>。之后暂停也可以，Stagio 会记住这个程序。</li>
+            <li>在 Stagio 按 <b>Play</b> / <b>Pause</b>；歌和歌单还是在那个程序里选。</li>
+            <li><b>Fade out</b> 把音乐平滑地降到 0 并暂停，下次播放时音量会回到原来的大小。旁边的秒数决定要多久。<b>Fade in</b> 开始播放并慢慢升上来。</li>
+          </ol>
+          <div class="try"><b>试一试</b><p>放一首歌，秒数设 5，按 Fade out。再按 Fade in。在手机的快捷列也做一次。</p></div>
+        </section>
+
+        <section id="cues">
+          <h2>7 · Cue <span class="tag">Standard · Extra</span></h2>
+          <div class="t-meta"><span class="tag">5 分钟</span></div>
+          <p>Cue 是一个按钮做好几件事，适合每场都会重复的时刻。Stagio 已经带了四个：<b>Opening</b>（开场：音乐淡出，从第 1 页放映）、<b>Break</b>（中场：黑屏，音乐淡入）、<b>Resume</b>（继续）、<b>Close</b>（散场）。</p>
+          <ol class="steps">
+            <li>在底部的 Cues 按 <b>Edit</b>，点 <b>Opening · music out, slide 1</b> 看它的步骤：<i>Music · fade out and pause</i>，然后 <i>Slides · start show</i>（from slide 1）。淡出在背景进行，放映会马上开始。</li>
+            <li>按你们的习惯改：秒数、从哪一页开始，或加一步 <i>Wait</i>。也可以按 <b>Add cue</b> 做自己的 Cue。</li>
+            <li>按一下 Cue 就执行。执行中按它，再按一次确认，就会停下。键盘 <code>1</code>–<code>9</code> 执行前 9 个 Cue。</li>
+          </ol>
+          <p>Cue 也可以在翻到某一页时自动执行，或由做投影片的人在那一页的备注写 <code>[cue: Break]</code>。</p>
+          <div class="try"><b>试一试</b><p>放一首歌，在手机快捷列按 Opening：音乐淡出，投影从第 1 页开始。</p></div>
+        </section>
+
+        <section id="countdown">
+          <h2>8 · 倒数和节目流程 <span class="tag">Standard · Extra</span></h2>
+          <div class="t-meta"><span class="tag">5 分钟</span></div>
+          <h3>开场倒数</h3>
+          <p>按顶栏的 <b>Countdown</b>（手机：More → Countdown）。选几分钟或倒数到几点、写一行标题（例如 Starting soon）和几句通知，勾选让音乐在 0 时刚好淡出，按 <b>Start</b>。倒数会全屏显示在投影机上（投影机要设成扩展）。</p>
+          <h3>节目流程 <span class="tag">Extra</span></h3>
+          <p>Run 栏 → <b>Edit…</b> → <b>New</b>，会先给一个常见的流程：倒数、敬拜、讲道、中场……改名、调顺序，为每一段选文件。活动中按 <b>Next part</b>（或 <code>G</code>），Stagio 就打开下一段的文件、开始放映、处理音乐。下一次同样的活动按 <b>Duplicate</b>，只要换文件。</p>
+          <p>先用 <b>Rehearse</b> 彩排一次。之后 <b>Reports</b> 会显示每一段和每一页实际用了多久；<b>Use these times as the plan</b> 把它们设为预定时间。活动结束后，报告会告诉你哪些段超时。</p>
+          <h3>讲台提示屏 <span class="tag">Extra</span></h3>
+          <p>Remote → <b>Stage display</b>，用讲员的手机或平板扫码：讲员看到这一页、下一页、放大的备注和剩余时间。你按顶栏的 <b>Stage</b> 发讯息给他，例如“还有 5 分钟”。</p>
+          <div class="try"><b>试一试</b><p>开一个 1 分钟的倒数，看它在投影上从 1:00 数到 0。</p></div>
+        </section>
+
+        <section id="edit">
+          <h2>9 · 活动中改投影片</h2>
+          <div class="t-meta"><span class="tag">3 分钟</span><span class="tag">所有版本</span></div>
+          <p>常见情况：放映已经开始，另一个人还在电脑上的 PowerPoint 改后面的歌词。</p>
+          <ul>
+            <li data-os="win"><b>编辑窗口会留在你正在改的那一页。</b>用手机、Cue 或翻页笔翻页时，PowerPoint 本来会把编辑窗口也拉到放映的那一页；Stagio 会把它放回原位。如果你想要它跟着放映走：Settings → Projector → <b>PowerPoint editing window during the show</b> → <b>Follows the show</b>。</li>
+            <li><b>缩略图会自己更新。</b>改完停手几秒，Stagio 会先重读你刚改的那几页，手机和控台上的缩略图就换成新的。只改了颜色或换了一张图（文字没变）也会更新。缩略图上方会显示有几页刚改过（例如 <i>2 edited</i>）。</li>
+            <li>还是觉得某张不对：按缩略图上方的 <b>Reload all</b>，全部重新画。</li>
+          </ul>
+          <div class="try"><b>试一试</b><p>开始放映。在电脑的 PowerPoint 编辑窗口打开第 6 页，改一个字<span data-os="win">，同时用手机按 Next：编辑窗口不会跳走</span>。停手几秒，看手机上第 6 页的缩略图换成新的。</p></div>
+        </section>
+
+        <section id="rehearse">
+          <h2>10 · 彩排清单</h2>
+          <div class="t-meta"><span class="tag">活动前一两天</span><span class="tag">20 分钟</span></div>
+          <p>用当天的电脑、投影机，在<b>场地的 Wi-Fi</b> 上做一次。很多问题（防火墙、AP 隔离、投影机分辨率）只会在场地出现。</p>
+          <ul class="ticks">
+            <li>按 <b>Check</b>：琥珀色和红色的项目都看过、修好。</li>
+            <li>手机在场地的 Wi-Fi 上连上，Remote 窗口没有橙色的防火墙提醒。</li>
+            <li>手机放在讲台或控台上，开着 <b>Keep this screen on</b>，连着一小时，看会不会断。</li>
+            <li>从头翻到尾一次，每一页的缩略图都对。</li>
+            <li>投影机上：倒数是全屏的，投影片没有被裁掉，没有出现演示者视图。</li>
+            <li>放一首歌，Fade out 和 Fade in 各一次，音响听得到。</li>
+            <li>每一个 Cue 按一次。</li>
+            <li>Extra：用 <b>Rehearse</b> 把节目流程从头按 Next part 走一遍，讲台提示屏收得到讯息，报告里的时间看起来对。</li>
+            <li data-os="win">每个视频都播得出声音，剩余时间在倒数。</li>
+            <li>改一页投影片，确认手机上的缩略图更新了。</li>
+          </ul>
+          <p><b>活动当天</b>，开场前 30 分钟：打开 Stagio 和投影片，手机连上，按一次 Check，放几秒音乐。</p>
+        </section>
+
+        <section id="trouble">
+          <h2>出问题时</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>看到的</th><th>做什么</th></tr></thead>
+              <tbody>
+                <tr><td>手机顶部红色 <b>LOST</b></td><td>等几秒，它会自己重连。10 秒后点 <b>Why?</b> 看要检查什么；电脑上打开 Remote 看有没有防火墙提醒。</td></tr>
+                <tr><td>在家能连，到场地连不上</td><td data-os="win">Windows 防火墙只允许了专用网络。电脑上 Remote → <b>Allow Stagio on this network…</b>。</td><td data-os="mac">场地的 Wi-Fi 可能把设备隔开了。用手机热点。</td></tr>
+                <tr><td>手机上的缩略图是旧的</td><td>在电脑改完停手几秒。还是不对，按 <b>Reload all</b>。</td></tr>
+                <tr data-os="win"><td>PowerPoint 编辑窗口一直跳去放映的那页</td><td>Settings → Projector → <b>Stays on its slide</b>。</td></tr>
+                <tr><td>点了缩略图，投影没变</td><td>手机上点缩略图只是先看大图，按 <b>Show this slide</b> 才会上投影。</td></tr>
+                <tr><td>手机自己锁屏了</td><td>More → <b>Keep this screen on</b>。</td></tr>
+                <tr><td>音乐按钮没反应</td><td>在音乐程序里先放一首歌，之后 Stagio 就能控制它。</td></tr>
+                <tr data-os="win"><td>投影上出现 PowerPoint 的演示者视图</td><td>Settings → Projector → PowerPoint presenter view → <b>Hide</b>，下次放映生效。</td></tr>
+                <tr><td>其他问题</td><td>Settings → About → <b>Save diagnostics</b>，把文件附在 <a href="https://github.com/Rojakiisme/stagio/issues">GitHub</a> 上回报。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>更多问题和每个功能的细节：<a href="../guide/zh.html">使用说明</a>。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span class="dim">Stagio · 上手教学</span>
+      <span class="links"><a href="../">下载</a><a href="../guide/zh.html">使用说明</a><a href="https://github.com/Rojakiisme/stagio/issues">回报问题</a><a href="../privacy.html">隐私</a></span>
+    </div>
+  </footer>
+</body>
+</html>

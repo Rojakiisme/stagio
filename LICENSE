@@ -1,0 +1,37 @@
+Stagio licence
+
+Copyright (C) 2026 Rojakiisme. All rights reserved.
+
+This licence covers the versions of Stagio released after 13 December 2026. The versions released
+up to that day (Windows: Lite 1.9, Standard 1.10, Extra 1.11 and earlier; Mac: Lite 1.9,
+Standard 1.9, Extra 1.10 and earlier; and every OneDesk version) were released under the GNU
+General Public License, version 3 or later, and stay under it.
+
+1. Using Stagio
+   You may install and use every version of Stagio released as a beta free of charge, with no time
+   limit, on any number of computers and for any purpose, including paid events. Stagio Lite stays
+   free to use after the beta. If later versions of Stagio Standard or Extra need a paid licence,
+   this will be announced on the download page and in the app first, and it will apply only to
+   versions released after the announcement.
+
+2. Sharing
+   You may give other people unmodified copies of the installers from the official download page,
+   https://rojakiisme.github.io/stagio/. You may not sell or rent Stagio, or share copies that have
+   been changed.
+
+3. What is not allowed
+   You may not change Stagio or make other programs from it, get around or remove any licence
+   check, or reverse engineer it, except where the law allows this whatever a licence says.
+
+4. No warranty
+   Stagio is provided "as is", without warranty of any kind. Test it with your own equipment before
+   an event; you use it at your own risk. As far as the law allows, Rojakiisme is not liable for
+   any damage or loss that comes from using Stagio, including during a live event.
+
+5. Other software
+   Stagio includes open-source components under their own licences, among them Electron, Chromium,
+   Node.js, Express and qrcode. Their licence notices come with the app (LICENSE.electron.txt,
+   LICENSES.chromium.html and each component's own notice), and this licence does not limit your
+   rights under them.
+
+Questions about this licence: https://github.com/Rojakiisme/stagio/issues

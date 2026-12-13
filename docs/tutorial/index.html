@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" data-only="en" data-other="zh.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f5f6" media="(prefers-color-scheme: light)">
+  <title>Stagio Tutorial: your first show in 30 minutes</title>
+  <meta name="description" content="Stagio tutorial: do it once, about 30 minutes. Install, run the slides, connect a phone, control the show from the phone, music, cues, the opening countdown, then a rehearsal checklist for the days before the event.">
+  <link rel="canonical" href="https://rojakiisme.github.io/stagio/tutorial/">
+  <link rel="alternate" hreflang="en" href="https://rojakiisme.github.io/stagio/tutorial/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://rojakiisme.github.io/stagio/tutorial/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://rojakiisme.github.io/stagio/tutorial/">
+  <!-- What chat apps and social sites show when this page is shared. The picture: design/share/ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stagio">
+  <meta property="og:title" content="Stagio Tutorial: your first show in 30 minutes">
+  <meta property="og:description" content="Stagio tutorial: do it once, about 30 minutes. Install, run the slides, connect a phone, control the show from the phone, music, cues, the opening countdown, then a rehearsal checklist for the days before the event.">
+  <meta property="og:url" content="https://rojakiisme.github.io/stagio/tutorial/">
+  <meta property="og:image" content="https://rojakiisme.github.io/stagio/img/share-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stagio's console with the slides, the music and the cues, and the same show on a phone">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../icons/favicon.png">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../site.css?v=20261212">
+  <script src="../prefs.js?v=20261212"></script>
+  <script src="../site.js?v=20261212" defer></script>
+</head>
+<body class="guide">
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../icons/icon-192.png" alt="" width="28" height="28"><picture><source srcset="../icons/wordmark-ink.svg" media="(prefers-color-scheme: light)"><img class="wm" src="../icons/wordmark.svg" alt="Stagio" width="62" height="20"></picture></a>
+      <nav class="topnav" aria-label="Site">
+        <a href="../#download">Download</a>
+        <a href="../tutorial/" aria-current="page">Learn</a>
+        <a class="ext" href="https://github.com/Rojakiisme/stagio">GitHub</a>
+        <button class="langbtn" type="button" data-lang-toggle>中文</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="g-hero" id="top">
+      <div>
+        <nav class="learn-tabs" aria-label="Learn"><a href="./" aria-current="page">Tutorial</a><a href="../guide/">Guide</a><a href="../guide/#video">Video · 1:47</a></nav>
+        <h1>Your first time with Stagio</h1>
+        <p class="lead">Do it once, start to finish: about 30 minutes. After that you can run an event's slides, music and projector on your own, from the PC or from a phone.</p>
+        <p>Practise with the slides you will really show, a day or two before the event, on the computer you will use on the day. Each lesson ends with a “Try it”: get it working, then go on. For the details of any feature, see the <a href="../guide/">Guide</a>.</p>
+        <div class="os-pick">
+          <span class="label">This tutorial is for</span>
+          <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+        </div>
+      </div>
+      <div>
+        <div class="box">
+          <h3>Have these ready</h3>
+          <ul class="ticks">
+            <li>A computer with PowerPoint<span data-os="win"> (Windows 10 or 11)</span><span data-os="mac"> (macOS 13 or later)</span></li>
+            <li>A presentation, ideally the one for this event</li>
+            <li>A phone on <b>the same Wi-Fi</b> as the computer</li>
+            <li>A projector or TV (you can practise without one: the show covers the computer's screen; use the phone or the keyboard, and Esc ends it)</li>
+            <li>Standard and Extra: the app you usually play music with on that computer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="g-layout">
+      <aside class="side" id="side">
+        <div class="side-tools">
+          <div class="search">
+            <input id="q" type="search" placeholder="Search tutorial &amp; guide" aria-label="Search tutorial &amp; guide" autocomplete="off" spellcheck="false">
+            <kbd>/</kbd><button class="clear" id="qClear" type="button">Clear</button>
+          </div>
+          <button class="btn side-toggle" type="button" aria-expanded="false" aria-controls="sidePanel">Contents</button>
+        </div>
+        <p class="search-info" id="qInfo" aria-live="polite"></p>
+        <div class="other-hits" id="otherHits" hidden></div>
+        <div class="side-panel" id="sidePanel">
+          <div class="seg" role="group" aria-label="Windows / Mac"><button type="button" data-set-os="win" aria-pressed="true">Windows</button><button type="button" data-set-os="mac" aria-pressed="false">Mac</button></div>
+          <nav class="toc" id="toc" aria-label="Contents">
+            <a href="#path">The route</a>
+            <a href="#install">1 · Install and first start</a>
+            <a href="#console">2 · The console</a>
+            <a href="#slides">3 · Run the slides</a>
+            <a href="#connect">4 · Connect a phone</a>
+            <a href="#phone">5 · Run it from the phone</a>
+            <a href="#music">6 · Music <small>Std · Extra</small></a>
+            <a href="#cues">7 · Cues <small>Std · Extra</small></a>
+            <a href="#countdown">8 · Countdown and run of show <small>Std · Extra</small></a>
+            <a href="#edit">9 · Editing slides during the event</a>
+            <a href="#rehearse">10 · Rehearsal checklist</a>
+            <a href="#trouble">When something goes wrong</a>
+          </nav>
+          <div class="toc-other" id="tocOther" data-src="../guide/" data-name="Guide"></div>
+          <div class="side-foot"><a href="#top">↑ Back to top</a> · <a href="../guide/">Guide</a></div>
+        </div>
+      </aside>
+
+      <div class="g-body">
+        <p class="no-results" id="noResults" hidden>Nothing found. Try another word, or press Esc to clear the search.</p>
+
+        <section id="path">
+          <h2>The route</h2>
+          <p>With Lite, lessons 1–5, 9 and 10 are all you need. Standard adds music, cues and the countdown in lessons 6–8. Extra does them all; lesson 8 also has the run of show and the stage display.</p>
+          <ol class="t-path">
+            <li><a href="#install">Install and first start<small>5 min</small></a></li>
+            <li><a href="#console">The console<small>3 min</small></a></li>
+            <li><a href="#slides">Run the slides<small>5 min</small></a></li>
+            <li><a href="#connect">Connect a phone<small>3 min</small></a></li>
+            <li><a href="#phone">Run it from the phone<small>5 min</small></a></li>
+            <li><a href="#music">Music<small>Standard · Extra</small></a></li>
+            <li><a href="#cues">Cues<small>Standard · Extra</small></a></li>
+            <li><a href="#countdown">Countdown and run of show<small>Standard · Extra</small></a></li>
+            <li><a href="#edit">Editing slides during the event<small>3 min</small></a></li>
+            <li><a href="#rehearse">Rehearsal checklist<small>a day or two before</small></a></li>
+          </ol>
+        </section>
+
+        <section id="install">
+          <h2>1 · Install and first start</h2>
+          <div class="t-meta"><span class="tag">5 min</span><span class="tag">All editions</span></div>
+          <ol class="steps">
+            <li>Pick an edition on the <a href="../#download">download page</a>. <b>Lite</b>: for someone presenting their own slides. <b>Standard</b>: one person at the back running slides, music and projector. <b>Extra</b>: whoever runs the whole event (run of show, stage display, mixer). Not sure? Standard.</li>
+            <li data-os="win">Open the installer you downloaded. If Windows says “Windows protected your PC”, click <b>More info → Run anyway</b>. If nothing happens on a double-click, the antivirus is still checking the new file: try again in a few minutes.</li>
+            <li data-os="mac">Open the .dmg and drag Stagio to Applications. The first time, Control-click it → <b>Open</b>. When macOS asks whether it may control PowerPoint and your music app, choose <b>OK</b>.</li>
+            <li data-os="win"><b>When Windows Firewall asks whether Stagio may use the network, tick both “Private networks” and “Public networks”</b>, then Allow. This decides whether phones can connect: at home the network is usually private, but the Wi-Fi at a church, school or hotel is often public. With only one ticked, phones connect at home and not at the venue. Ticked the wrong one? Lesson 4 shows how to fix it.</li>
+            <li data-os="mac">When the macOS firewall asks whether Stagio may accept incoming connections, choose <b>Allow</b>.</li>
+          </ol>
+          <div class="try"><b>Try it</b><p>Stagio is open and its name at the top left says the edition you installed (for example Stagio Standard).</p></div>
+        </section>
+
+        <section id="console">
+          <h2>2 · The console</h2>
+          <div class="t-meta"><span class="tag">3 min</span><span class="tag">All editions</span></div>
+          <p>Stagio on the computer is the console. From the top:</p>
+          <ul>
+            <li><b>Top bar</b>: three status lights on the left, <b>PPT</b> (PowerPoint), <b>Music</b> (the music app) and <b>Link</b> (connection); green means fine. On the right <b>Check</b> (before the event), <b>Countdown</b>, <b>Stage</b> (stage display), <b>Remote</b> (connect phones), <b>Settings</b> and the clock. What your edition doesn't have isn't there.</li>
+            <li><b>Slides</b>: <b>Program</b> is what is on the projector now, <b>Preview</b> the slide after it, with the notes beside them. Under them <b>Prev · Black · White · Next</b>, then every slide of the presentation.</li>
+            <li><b>Music</b> and <b>Output</b> (right): play, fades, volume, sound device, projector mode.</li>
+            <li><b>Cues</b> (bottom): buttons that do several things at once. In Extra the <b>Run</b> bar at the top is the run of show.</li>
+          </ul>
+          <div class="try"><b>Try it</b><p>Press <code>?</code> on the keyboard to see every key. The ones you'll use most: <code>→</code> next, <code>←</code> previous, <code>B</code> black, <code>W</code> white, <code>F5</code> start the show.</p></div>
+        </section>
+
+        <section id="slides">
+          <h2>3 · Run the slides</h2>
+          <div class="t-meta"><span class="tag">5 min</span><span class="tag">All editions</span></div>
+          <ol class="steps">
+            <li>Choose your file in the menu above Slides, or <b>Open…</b> it if it isn't open yet. The slides appear after a few seconds (longer the first time: Stagio draws them one by one in the background).</li>
+            <li>Press <b>Start</b> (or <code>F5</code>) to start at slide 1. To start somewhere else: while no show runs, click that slide.</li>
+            <li>Change slides with <b>Next</b> / <b>Prev</b>, the arrow keys or a clicker. <b>Black</b> (<code>B</code>) blanks the projector, say for a prayer or when the speaker wants everyone's eyes on them; press it again to come back.</li>
+            <li>During the show, click any slide to go straight to it.</li>
+            <li><b>End show</b> ends it.</li>
+          </ol>
+          <p data-os="win">A slide with a video: the bar under Program plays and pauses it, starts it again and shows the time left (amber in the last 10 seconds). Tick <b>Next slide when the video ends</b> and the show moves on by itself.</p>
+          <p data-os="win">PowerPoint's own Presenter View covering Stagio once a projector is connected: Settings → Projector → <b>PowerPoint presenter view</b> → <b>Hide</b>. Set the projector to <b>Extend</b>: the slides go on the projector and Stagio stays on your screen.</p>
+          <div class="try"><b>Try it</b><p>Start the show, go to slide 3, press <code>B</code> and again to come back, click slide 1 to jump back, then End show.</p></div>
+        </section>
+
+        <section id="connect">
+          <h2>4 · Connect a phone</h2>
+          <div class="t-meta"><span class="tag">3 min</span><span class="tag">All editions</span></div>
+          <ol class="steps">
+            <li>Put the phone on the computer's Wi-Fi. Not mobile data, not a guest network.</li>
+            <li>On the computer press <b>Remote</b> and scan the code with the phone's <b>camera</b>, then open the link (Safari or Chrome). Scanners inside chat apps sometimes can't open it; the camera always can. Or type the address shown, then the 6-digit PIN.</li>
+            <li>Follow the steps in the Remote window to <b>add it to the home screen</b>: from then on it opens like an app, no scanning.</li>
+            <li>The first time it connects, the phone takes you through a 5-step tour. To see it again: <b>More → Quick tour</b>.</li>
+          </ol>
+          <h3>When it doesn't connect</h3>
+          <ul>
+            <li><b>On the phone</b>: after 10 seconds without a connection the red bar at the top has <b>Why?</b>; it lists what to check, including the Wi-Fi this phone was on last time. Fix it, then <b>Try again</b>.</li>
+            <li data-os="win"><b>On the computer</b>: open <b>Remote</b>. When Windows Firewall keeps phones out on this network, an amber box at the top says <b>Phones can't connect on this network</b>, and why. Press <b>Allow Stagio on this network…</b> and Yes in Windows' administrator prompt. Stagio opens only its own port (7300), and only to the local network. Check lists it too.</li>
+            <li><b>The computer changed networks</b> (or the router gave it a new address): the Remote window says so, and phones that were connected scan the new code once.</li>
+            <li>Still nothing: the router may keep devices apart (“AP isolation”). Use <span data-os="win">Stagio Wi-Fi, </span>a phone hotspot or Bluetooth, under Remote → <i>No Wi-Fi…?</i>; see the <a href="../guide/#phone">Guide</a>.</li>
+          </ul>
+          <div class="try"><b>Try it</b><p>The phone shows the slides, with a green <b>OK</b> at the top left. Lock the phone for a minute and open it again: it connects again by itself.</p></div>
+        </section>
+
+        <section id="phone">
+          <h2>5 · Run it from the phone</h2>
+          <div class="t-meta"><span class="tag">5 min</span><span class="tag">All editions</span></div>
+          <div class="pmap">
+            <div class="pm" aria-hidden="true">
+              <div><span class="ok">■ OK</span><span class="grow"></span><span class="chip">Awake</span><span>21:05</span><span class="pin">1</span></div>
+              <div class="prog">Program<span class="pin">2</span></div>
+              <div class="two"><span>Preview</span><span>Notes</span><span class="pin">3</span></div>
+              <div><span class="chip">Play</span><span class="chip">Fade out</span><span class="chip">Opening</span><span class="pin">4</span></div>
+              <div class="grid"><span></span><span></span><span></span><span></span><span></span><span></span><span class="pin">5</span></div>
+              <div class="start">Start show<span class="pin">6</span></div>
+              <div class="nav"><span class="on">Slides</span><span>Music</span><span>Output</span><span>Cues</span><span>More<i class="dot"></i></span><span class="pin">7</span></div>
+            </div>
+            <ol class="legend-list">
+              <li><b>Top bar</b>: the connection (<b>OK</b>, or a red <b>LOST</b>), <b>Awake</b> (whether the screen stays on) and the clock. Countdown shows here too while one runs.</li>
+              <li><b>Program</b>: what is on the projector now.</li>
+              <li><b>Preview</b> (the next slide) and the <b>notes</b>; A− / A+ change their size.</li>
+              <li><b>Quick row</b> (Standard, Extra): music Play, Fade out, Fade in, and every cue. No need to leave the slides during the show.</li>
+              <li><b>Every slide</b>: a tap shows it big first; it doesn't go on the projector yet.</li>
+              <li>A big red <b>Start show</b> before the show; during it <b>Prev · Black · White · Next</b>. They stay at the bottom while you scroll.</li>
+              <li><b>Tabs</b>: Slides, Music, Output, Cues, <b>More</b>. An amber dot on More means Check has something to look at.</li>
+            </ol>
+          </div>
+          <ol class="steps">
+            <li>Press <b>Start show</b>, then change slides with <b>Next</b> / <b>Prev</b> at the bottom.</li>
+            <li>To go to another slide, tap it: it opens <b>big</b>, and the projector hasn't changed. Swipe the big picture, or press <b>Slide before</b> / <b>Slide after</b>, to look at the slides around it. Sure? Press <b>Show this slide</b> (<b>Start show here</b> before the show). Wrong one? <b>Close</b>.</li>
+            <li>Music and cues are in the quick row; the full controls are on the <b>Music</b>, <b>Output</b> and <b>Cues</b> tabs, the same as on the computer.</li>
+            <li><b>More</b> has <b>Check</b>, <b>Countdown</b>, <b>Stage display</b>, <b>Keep this screen on</b>, <b>Settings</b>, <b>Quick tour</b> and the full Guide.</li>
+            <li>Before the show turn on <b>More → Keep this screen on</b>, so the phone on the lectern or in your pocket doesn't lock itself.</li>
+          </ol>
+          <div class="try"><b>Try it</b><p>Phone only: start the show, go forward two slides, tap slide 5, swipe to look at slides 4 and 6, press Show this slide, then Black and Black again.</p></div>
+        </section>
+
+        <section id="music">
+          <h2>6 · Music <span class="tag">Standard · Extra</span></h2>
+          <div class="t-meta"><span class="tag">3 min</span></div>
+          <ol class="steps">
+            <li>Play a song in the app you usually play music with on the computer<span data-os="win"> (a music app, a media player or a browser)</span><span data-os="mac"> (Music or Spotify)</span>. Pausing it afterwards is fine: Stagio remembers the app.</li>
+            <li>Press <b>Play</b> / <b>Pause</b> in Stagio; songs and playlists are still chosen in that app.</li>
+            <li><b>Fade out</b> takes the music smoothly to zero and pauses it; the next play is at the volume it had. The seconds box sets how long. <b>Fade in</b> starts it and brings it up slowly.</li>
+          </ol>
+          <div class="try"><b>Try it</b><p>Play a song, set the seconds to 5 and press Fade out. Then Fade in. Do it once from the phone's quick row too.</p></div>
+        </section>
+
+        <section id="cues">
+          <h2>7 · Cues <span class="tag">Standard · Extra</span></h2>
+          <div class="t-meta"><span class="tag">5 min</span></div>
+          <p>A cue is one button that does several things: for the moments that come back every event. Stagio comes with four: <b>Opening</b> (music out, show from slide 1), <b>Break</b> (black, music in), <b>Resume</b> and <b>Close</b>.</p>
+          <ol class="steps">
+            <li>Press <b>Edit</b> by the Cues at the bottom and open <b>Opening · music out, slide 1</b> to see its steps: <i>Music · fade out and pause</i>, then <i>Slides · start show</i> (from slide 1). The fade runs in the background, so the show starts at once.</li>
+            <li>Make it yours: the seconds, the slide to start from, a <i>Wait</i> step. Or <b>Add cue</b> for one of your own.</li>
+            <li>A press runs the cue. Press it while it runs, and again to confirm, to stop it. Keys <code>1</code>–<code>9</code> run the first nine cues.</li>
+          </ol>
+          <p>A cue can also run by itself when the show reaches a slide, or the person making the slides writes <code>[cue: Break]</code> in that slide's notes.</p>
+          <div class="try"><b>Try it</b><p>Play a song, then press Opening in the phone's quick row: the music fades out and the show starts at slide 1.</p></div>
+        </section>
+
+        <section id="countdown">
+          <h2>8 · Countdown and run of show <span class="tag">Standard · Extra</span></h2>
+          <div class="t-meta"><span class="tag">5 min</span></div>
+          <h3>Opening countdown</h3>
+          <p>Press <b>Countdown</b> in the top bar (phone: More → Countdown). Choose minutes or a time to count to, a title line (say Starting soon) and a few notices, tick that the music fades out to end at zero, and press <b>Start</b>. The countdown fills the projector (set the projector to Extend).</p>
+          <h3>Run of show <span class="tag">Extra</span></h3>
+          <p>Run bar → <b>Edit…</b> → <b>New</b> starts you with a common event: countdown, worship, talk, break… Rename, reorder, choose each part's file. During the event press <b>Next part</b> (or <code>G</code>): Stagio opens the next part's file, starts its show and takes care of the music. Next time, <b>Duplicate</b> it and change only the files.</p>
+          <p>Run it once with <b>Rehearse</b>. Afterwards <b>Reports</b> shows how long each part and each slide really took; <b>Use these times as the plan</b> makes them the planned minutes. After the event, the report tells you which parts ran over.</p>
+          <h3>Stage display <span class="tag">Extra</span></h3>
+          <p>Remote → <b>Stage display</b>, scanned with the speaker's phone or tablet: they see this slide, the next one, big notes and the time left. Send them a message with <b>Stage</b> in the top bar, like “5 minutes left”.</p>
+          <div class="try"><b>Try it</b><p>Start a 1-minute countdown and watch it go from 1:00 to 0 on the projector.</p></div>
+        </section>
+
+        <section id="edit">
+          <h2>9 · Editing slides during the event</h2>
+          <div class="t-meta"><span class="tag">3 min</span><span class="tag">All editions</span></div>
+          <p>It happens: the show has started, and someone is still fixing lyrics further on, in PowerPoint on the same computer.</p>
+          <ul>
+            <li data-os="win"><b>The editing window stays on the slide being edited.</b> When the show moves (from a phone, a cue or a clicker), PowerPoint would take its editing window to that slide too; Stagio puts it back. Rather have it follow the show? Settings → Projector → <b>PowerPoint editing window during the show</b> → <b>Follows the show</b>.</li>
+            <li><b>The pictures of the slides update themselves.</b> A few seconds after the editing stops, Stagio reads the slides just edited first, and the phones and the console show the new pictures. A changed colour or a swapped picture (same text) counts too. Above the slides it says how many were just edited (say <i>2 edited</i>).</li>
+            <li>One still looks wrong: <b>Reload all</b> above the slides draws them all again.</li>
+          </ul>
+          <div class="try"><b>Try it</b><p>Start the show. In PowerPoint's editing window go to slide 6 and change a word<span data-os="win">, while pressing Next on the phone: the editing window stays where it is</span>. Stop for a few seconds and watch slide 6 change on the phone.</p></div>
+        </section>
+
+        <section id="rehearse">
+          <h2>10 · Rehearsal checklist</h2>
+          <div class="t-meta"><span class="tag">A day or two before</span><span class="tag">20 min</span></div>
+          <p>With the computer and projector of the day, on <b>the venue's Wi-Fi</b>. Many problems (the firewall, AP isolation, the projector's resolution) only show up there.</p>
+          <ul class="ticks">
+            <li>Press <b>Check</b>: every amber or red item looked at and fixed.</li>
+            <li>The phone connects on the venue's Wi-Fi, and the Remote window has no amber firewall box.</li>
+            <li>The phone on the lectern or desk, with <b>Keep this screen on</b>, connected for an hour: does it stay connected?</li>
+            <li>Every slide once, start to end: each picture is right.</li>
+            <li>On the projector: the countdown fills it, the slides aren't cut off, no Presenter View.</li>
+            <li>A song: Fade out and Fade in once each, heard on the speakers.</li>
+            <li>Every cue pressed once.</li>
+            <li>Extra: the run of show from the start with <b>Rehearse</b> and Next part; the stage display gets a message; the report's times look right.</li>
+            <li data-os="win">Every video plays with sound, and the time left counts down.</li>
+            <li>A slide edited: the phone shows the new picture.</li>
+          </ul>
+          <p><b>On the day</b>, 30 minutes before: open Stagio and the slides, connect the phone, press Check once, play a few seconds of music.</p>
+        </section>
+
+        <section id="trouble">
+          <h2>When something goes wrong</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>You see</th><th>Do this</th></tr></thead>
+              <tbody>
+                <tr><td>A red <b>LOST</b> at the top of the phone</td><td>Wait a few seconds: it reconnects by itself. After 10 seconds tap <b>Why?</b> for what to check; on the computer open Remote for a firewall warning.</td></tr>
+                <tr><td>Phones connect at home but not at the venue</td><td data-os="win">Windows Firewall allows Stagio on private networks only. On the computer: Remote → <b>Allow Stagio on this network…</b>.</td><td data-os="mac">The venue's Wi-Fi may keep devices apart. Use a phone hotspot.</td></tr>
+                <tr><td>An old picture of a slide on the phone</td><td>Stop editing for a few seconds. Still old: <b>Reload all</b>.</td></tr>
+                <tr data-os="win"><td>PowerPoint's editing window keeps jumping to the slide on the projector</td><td>Settings → Projector → <b>Stays on its slide</b>.</td></tr>
+                <tr><td>Tapped a slide, the projector didn't change</td><td>On a phone a tap shows the slide big first; <b>Show this slide</b> puts it on the projector.</td></tr>
+                <tr><td>The phone locks itself</td><td>More → <b>Keep this screen on</b>.</td></tr>
+                <tr><td>The music buttons do nothing</td><td>Play a song in the music app first; from then on Stagio can control it.</td></tr>
+                <tr data-os="win"><td>PowerPoint's Presenter View on the projector</td><td>Settings → Projector → PowerPoint presenter view → <b>Hide</b>; it applies from the next show.</td></tr>
+                <tr><td>Anything else</td><td>Settings → About → <b>Save diagnostics</b>, and attach the file to a report on <a href="https://github.com/Rojakiisme/stagio/issues">GitHub</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>More questions, and every feature in detail: the <a href="../guide/">Guide</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span class="dim">Stagio · Tutorial</span>
+      <span class="links"><a href="../">Download</a><a href="../guide/">Guide</a><a href="https://github.com/Rojakiisme/stagio/issues">Report a problem</a><a href="../privacy.html">Privacy</a></span>
+    </div>
+  </footer>
+</body>
+</html>
