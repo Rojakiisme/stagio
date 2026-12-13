@@ -76,7 +76,6 @@ html.os-win [data-os="mac"], html.os-mac [data-os="win"] { display: none !import
   .topnav a { padding: 8px 8px; }
 }
 @media (max-width: 560px) {
-  .topnav .ext { display: none; } /* GitHub is in the footer and the price section too */
   .topnav .get { display: none; }
   .brand { gap: 8px; }
   .langbtn { margin-left: 4px; padding: 7px 9px; }
