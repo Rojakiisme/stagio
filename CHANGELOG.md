@@ -4,13 +4,27 @@ What changed in each release, newest first. Each edition has its own version num
 Standard, Extra; Windows and Mac). The download page always has the newest of each:
 https://rojakiisme.github.io/stagio/
 
-## Next release
+## 2026-12-15 · Windows Lite 1.10 · Standard 1.11 · Extra 1.12 · Mac 1.10 · 1.10 · 1.11
 
 - **Licence**: Stagio is no longer open source. From this version on it has its own licence
   (LICENSE): every beta is free to use, with no time limit, on any number of computers, and Stagio
   Lite stays free after the beta. If Standard or Extra later need a paid licence, the download page
   and the app will say so first. The versions released up to 13 December 2026 stay under the
   GPL-3.0.
+- **More in the pre-event check** (every edition, Windows and Mac): Stagio reads the saved
+  presentation file and reports, besides the slow decorative text it found before (Windows):
+  - **pictures stored far larger than they are shown** (a phone photo in a corner of a slide). Speed
+    up… makes a copy with those pictures scaled down to what the slides need,
+    "<name> (smaller pictures).pptx", saved next to the file and opened; the file itself stays as it
+    is. Only the pictures change, and they keep more detail than a full HD projector shows;
+  - **videos and sounds**: in a format PowerPoint plays on this computer (H.265 / HEVC phone videos
+    need HEVC Video Extensions on Windows, WMV and AVI don't play on a Mac), 4K videos that can
+    stutter, linked videos, sounds and pictures that are gone or only in OneDrive / iCloud, and
+    online videos that need the internet. Details… lists each one with its slides;
+  - **a very large file** (over 200 MB), and how much of it is video;
+  - Extra: **run-of-show files only in the cloud**, which would need the internet to open.
+  The green line now says what was checked ("No slow text or oversized pictures in this file")
+  instead of "Nothing in this file slows PowerPoint down".
 
 ## 2026-12-13 · Windows Lite 1.9 · Standard 1.10 · Extra 1.11 · Mac 1.9 · 1.9 · 1.10
 

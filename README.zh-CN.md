@@ -172,7 +172,8 @@ GitHub 打出来的文件叫 `Stagio-Extra-1.0.0-beta-mac-<arm64|x64>.dmg` 这�
 | --- | --- | --- |
 | Presentation | PowerPoint 有没有开、文件有没有打开、是不是停在“受保护的视图”；同时开了好几个文件时会提醒你确认是哪一个 | Open… / Enable editing |
 | Slide images | 缩略图是不是都做好了，还要多久 | |
-| Speed in PowerPoint | 这个文件在 Windows 上会不会翻页很慢 | Speed up… |
+| Speed in PowerPoint | 会不会拖慢 PowerPoint：Windows 上的装饰文字（见下文）、存得比显示时大很多的图片、超过 200 MB 的文件 | Speed up… |
+| Videos and sounds | 文件里的视频和声音这台电脑能不能播（例如手机拍的 H.265 视频）、4K 视频、链接的视频/声音/图片还在不在或只在云端、需要网络的线上视频 | Details… |
 | Projector | 有没有接上第二个屏幕（扩展模式），投影片会放在哪个屏幕 | Extend |
 | Presenter View | 接了投影机时，PowerPoint 的演示者视图会不会盖住 Stagio | Hide it |
 | Sound | 目前的输出设备、是否静音、音量是否太低 | Unmute |
@@ -241,6 +242,18 @@ Stagio 打开文件时会自动检查：本机文件直接读文件，不占用 
 - 点开会列出每份备份的时间和大小，按 **Restore** 两次（第二次显示 Confirm restore）就把那个版本放回原位：Stagio 先把文件现在的样子也存成一份备份，然后 PowerPoint 关掉文件、换回旧版本、再重新打开。所以还原之后反悔，可以用同样的方法换回来。
 - 本机文件是逐字节换回；OneDrive / SharePoint 上的共享文件则是在 PowerPoint 里把旧版本“另存”回原来的位置，所有共享的人都会拿到，之后的修改（包括别人的）会被替换掉。**共享文件的还原还没在真正的 OneDrive / SharePoint 上测试过**；如果失败，旧版本会留在 PowerPoint 里打开，提示会告诉你用“另存为”放回去。
 - 只能在主控电脑上做，放映中不能做。备份一共保留最近 5 份（加速和还原的备份合起来算），正在还原的那份不会被删。
+
+### 太大的图片、视频和链接的文件
+
+Check 也会直接读投影片文件（Windows 和 Mac 都会，不占用 PowerPoint），文件存档后会再读一次：
+
+- **图片比显示时大很多**：例如手机照片原图只放在投影片的一角。这种图片要占几 MB，PowerPoint 每次换到那一页都要先打开整张原图，文件也开得慢、存得慢。**Speed up…** 里的 **Make a copy with smaller pictures** 会在原文件旁边另存一份 `<文件名> (smaller pictures).pptx` 并打开，**原文件完全不改**。副本里只有那些图片变小了（缩到投影片需要的大小，细节仍多于全高清投影机能显示的），投影片、裁切、动画和链接都不变。用 PowerPoint 做的测试文件：图片 11.5 MB 变成 1.6 MB，用 PowerPoint 把每一页导出来比较，看不出差别。
+- **视频和声音**：放在文件里的视频是什么格式、编码、画面大小；手机拍的 H.265（HEVC）视频在没有装 HEVC Video Extensions 的 Windows 电脑上，PowerPoint 播不出来；Mac 版 PowerPoint 不能播 WMV 和 AVI；4K 视频在笔记本上可能会卡。
+- **链接的文件**：链接（不是插入）的视频、声音和图片还在不在这台电脑上；只在 OneDrive / iCloud 云端、没有下载到电脑的，现场没有网络就打不开；线上视频（例如 YouTube）需要网络。
+- **很大的文件**：超过 200 MB 时提醒，并说明其中多少是视频。
+- Extra：流程表里的文件如果只在云端，也会提醒。
+
+按 **Details…** 会列出每个视频和声音在第几页、是什么、有什么问题。最终还是要在放映中把每个视频播一次，那才是真正的测试。
 
 ## 调整版面
 

@@ -58,6 +58,10 @@ A fix raises the last number, a new feature the middle one.
 - **Speed-up** for Canva exports that take seconds per slide in PowerPoint for Windows (decorative
   text in a font without those letters): turns that text into a picture in the same place, so the
   slide looks the same and changes instantly. A backup is kept.
+- **File check** (pre-show check): pictures stored far larger than they are shown (a copy with
+  them scaled down is one click), videos this computer can't play (such as H.265 phone videos),
+  linked videos, sounds and pictures that are gone or only in the cloud, online videos, very large
+  files.
 - **Music** (Standard, Extra): whichever app plays it: a music app, a media player or a browser
   (on Windows, anything in the system media controls; on the Mac, Music or Spotify). Play/pause,
   skip, jump within the track, and smooth fades that change only that app: fade out, fade in, or
